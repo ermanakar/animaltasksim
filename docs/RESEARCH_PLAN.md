@@ -121,7 +121,13 @@ that fails its gate stops the sequence; the failure is the result.
    43 animals qualify from session metadata held since September (the frame
    saved for the replication; no trial or performance field). Two primary and
    three secondary claims, 99% intervals, one run, no interim look.
-   [Protocol](CONFIRMATION_PROTOCOL.md).
+   **Run once, November 28–30: all five claims confirmed.** All 43 animals
+   were eligible and every run condition held. State beyond history and
+   history beyond state both hold in untouched animals, with sizes close to
+   development. The omission claim (P3) is confirmed but not robust to
+   removing the largest lab. No untouched animals remain for this question.
+   [Protocol](CONFIRMATION_PROTOCOL.md) ·
+   [report](CONFIRMATION.md).
 
 6. **Consequences for agents.** Only after milestone 3: define state-level
    fingerprints and ask whether any agent reproduces them. Until then no

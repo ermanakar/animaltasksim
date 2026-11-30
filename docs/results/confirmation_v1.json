@@ -1,0 +1,783 @@
+{
+ "status": "confirmatory, internally frozen: animals whose trials were never downloaded by this project",
+ "level": 0.99,
+ "conditions": {
+  "eligible_animals": 43,
+  "enough_animals": true,
+  "nonconverged_fraction": 0.0,
+  "numerical_resolution": 0.00014519818281450334,
+  "fits_met": true,
+  "method_check_passed": true
+ },
+ "claims": {
+  "c1_state_beyond_history": {
+   "reading": "confirmed",
+   "quantities": {
+    "state_drift": {
+     "animals": 43,
+     "mean": 0.017876932958062502,
+     "interval": [
+      0.013648783294119294,
+      0.022519164421523963
+     ],
+     "animals_in_predicted_direction": 43
+    },
+    "state_switching": {
+     "animals": 43,
+     "mean": 0.012318859321106794,
+     "interval": [
+      0.008587279734682908,
+      0.016098296987941067
+     ],
+     "animals_in_predicted_direction": 40
+    }
+   }
+  },
+  "c2_history_beyond_state": {
+   "reading": "confirmed",
+   "quantities": {
+    "history_drift": {
+     "animals": 43,
+     "mean": 0.009634719417948061,
+     "interval": [
+      0.006704261596352322,
+      0.012975996444302858
+     ],
+     "animals_in_predicted_direction": 42
+    },
+    "history_switching": {
+     "animals": 43,
+     "mean": 0.011239905893357032,
+     "interval": [
+      0.0070780798379510975,
+      0.01609970878111002
+     ],
+     "animals_in_predicted_direction": 40
+    }
+   }
+  },
+  "p1_congruence": {
+   "reading": "confirmed",
+   "quantities": {
+    "p1_congruence": {
+     "animals": 43,
+     "mean": -0.07427582041333088,
+     "interval": [
+      -0.1070955789195409,
+      -0.042051208421229544
+     ],
+     "animals_in_predicted_direction": 37
+    }
+   }
+  },
+  "p2_magnitude": {
+   "reading": "confirmed",
+   "quantities": {
+    "p2_magnitude": {
+     "animals": 43,
+     "mean": 0.179245219766737,
+     "interval": [
+      0.11860415456539702,
+      0.24000493711992515
+     ],
+     "animals_in_predicted_direction": 37
+    }
+   }
+  },
+  "p3_omission": {
+   "reading": "confirmed",
+   "quantities": {
+    "p3_omission": {
+     "animals": 26,
+     "mean": 0.09667711526826543,
+     "interval": [
+      0.028530852844398893,
+      0.1652775106630401
+     ],
+     "animals_in_predicted_direction": 21
+    }
+   }
+  }
+ },
+ "sensitivity": {
+  "without_largest_lab": {
+   "lab_removed": "angelakilab",
+   "c1_state_beyond_history": {
+    "reading": "confirmed",
+    "quantities": {
+     "state_drift": {
+      "animals": 20,
+      "mean": 0.01745846314822699,
+      "interval": [
+       0.010000956740916842,
+       0.02583910560017186
+      ],
+      "animals_in_predicted_direction": 20
+     },
+     "state_switching": {
+      "animals": 20,
+      "mean": 0.011760789559213338,
+      "interval": [
+       0.00617908924367646,
+       0.018226239883515953
+      ],
+      "animals_in_predicted_direction": 18
+     }
+    }
+   },
+   "c2_history_beyond_state": {
+    "reading": "confirmed",
+    "quantities": {
+     "history_drift": {
+      "animals": 20,
+      "mean": 0.013655264349229524,
+      "interval": [
+       0.009079066382550327,
+       0.019212384931493843
+      ],
+      "animals_in_predicted_direction": 20
+     },
+     "history_switching": {
+      "animals": 20,
+      "mean": 0.01709067420020553,
+      "interval": [
+       0.011064996645385837,
+       0.025016082008137357
+      ],
+      "animals_in_predicted_direction": 20
+     }
+    }
+   },
+   "p1_congruence": {
+    "reading": "confirmed",
+    "quantities": {
+     "p1_congruence": {
+      "animals": 20,
+      "mean": -0.07427428302057594,
+      "interval": [
+       -0.12648346056338286,
+       -0.02948864285612768
+      ],
+      "animals_in_predicted_direction": 17
+     }
+    }
+   },
+   "p2_magnitude": {
+    "reading": "confirmed",
+    "quantities": {
+     "p2_magnitude": {
+      "animals": 20,
+      "mean": 0.19613884320156788,
+      "interval": [
+       0.10545232737107958,
+       0.2937605826287789
+      ],
+      "animals_in_predicted_direction": 18
+     }
+    }
+   },
+   "p3_omission": {
+    "reading": "not confirmed",
+    "quantities": {
+     "p3_omission": {
+      "animals": 10,
+      "mean": 0.03442624773411988,
+      "interval": [
+       -0.0857564426545997,
+       0.15348617210662913
+      ],
+      "animals_in_predicted_direction": 6
+     }
+    }
+   }
+  },
+  "chronological_split": {
+   "c1_state_beyond_history": {
+    "reading": "confirmed",
+    "quantities": {
+     "state_drift": {
+      "animals": 43,
+      "mean": 0.022453800802422257,
+      "interval": [
+       0.015869742120849087,
+       0.030600579489572656
+      ],
+      "animals_in_predicted_direction": 43
+     },
+     "state_switching": {
+      "animals": 43,
+      "mean": 0.011385804914261452,
+      "interval": [
+       0.006411903204009978,
+       0.017278958631315806
+      ],
+      "animals_in_predicted_direction": 36
+     }
+    }
+   },
+   "c2_history_beyond_state": {
+    "reading": "confirmed",
+    "quantities": {
+     "history_drift": {
+      "animals": 43,
+      "mean": 0.009265250488377466,
+      "interval": [
+       0.006113853455442204,
+       0.012989143267847813
+      ],
+      "animals_in_predicted_direction": 39
+     },
+     "history_switching": {
+      "animals": 43,
+      "mean": 0.010883477870080037,
+      "interval": [
+       0.00758589460030905,
+       0.014442699354670277
+      ],
+      "animals_in_predicted_direction": 40
+     }
+    }
+   }
+  },
+  "intervals_95": {
+   "c1_state_beyond_history": {
+    "reading": "confirmed",
+    "quantities": {
+     "state_drift": {
+      "animals": 43,
+      "mean": 0.017876932958062502,
+      "interval": [
+       0.014564545036424643,
+       0.02138097615776523
+      ],
+      "animals_in_predicted_direction": 43
+     },
+     "state_switching": {
+      "animals": 43,
+      "mean": 0.012318859321106794,
+      "interval": [
+       0.009507389371973991,
+       0.01522872143923661
+      ],
+      "animals_in_predicted_direction": 40
+     }
+    }
+   },
+   "c2_history_beyond_state": {
+    "reading": "confirmed",
+    "quantities": {
+     "history_drift": {
+      "animals": 43,
+      "mean": 0.009634719417948061,
+      "interval": [
+       0.007312705271711329,
+       0.012178584775014852
+      ],
+      "animals_in_predicted_direction": 42
+     },
+     "history_switching": {
+      "animals": 43,
+      "mean": 0.011239905893357032,
+      "interval": [
+       0.0080735178264176,
+       0.014766030150253254
+      ],
+      "animals_in_predicted_direction": 40
+     }
+    }
+   },
+   "p1_congruence": {
+    "reading": "confirmed",
+    "quantities": {
+     "p1_congruence": {
+      "animals": 43,
+      "mean": -0.07427582041333088,
+      "interval": [
+       -0.09849929359124777,
+       -0.050596218933958985
+      ],
+      "animals_in_predicted_direction": 37
+     }
+    }
+   },
+   "p2_magnitude": {
+    "reading": "confirmed",
+    "quantities": {
+     "p2_magnitude": {
+      "animals": 43,
+      "mean": 0.179245219766737,
+      "interval": [
+       0.13330449475617664,
+       0.22561875617141122
+      ],
+      "animals_in_predicted_direction": 37
+     }
+    }
+   },
+   "p3_omission": {
+    "reading": "confirmed",
+    "quantities": {
+     "p3_omission": {
+      "animals": 26,
+      "mean": 0.09667711526826543,
+      "interval": [
+       0.04404961867676746,
+       0.14875753509679351
+      ],
+      "animals_in_predicted_direction": 21
+     }
+    }
+   }
+  }
+ },
+ "reported_without_claim": {
+  "comparison": {
+   "status": "confirmatory, internally frozen: animals whose trials were never downloaded by this project",
+   "conditions": {
+    "nonconverged_fraction": 0.0,
+    "numerical_resolution": 0.00014519818281450334,
+    "met": true
+   },
+   "decisions": {
+    "state": true,
+    "history": true,
+    "form": "drift"
+   },
+   "robust": {
+    "state": true,
+    "history": true,
+    "form": true
+   },
+   "primary": {
+    "animals": 43,
+    "decisions": {
+     "state": true,
+     "history": true,
+     "form": "drift"
+    },
+    "gains": {
+     "state_drift": {
+      "mean": 0.017876932958062502,
+      "interval": [
+       0.01459754923616804,
+       0.02139239047304404
+      ],
+      "animals_positive": 43
+     },
+     "state_switching": {
+      "mean": 0.012318859321106794,
+      "interval": [
+       0.009468469691184464,
+       0.015208979309157303
+      ],
+      "animals_positive": 40
+     },
+     "history_drift": {
+      "mean": 0.009634719417948061,
+      "interval": [
+       0.007309782440254133,
+       0.01220619245808671
+      ],
+      "animals_positive": 42
+     },
+     "history_switching": {
+      "mean": 0.011239905893357032,
+      "interval": [
+       0.008132054771136321,
+       0.014775445435165147
+      ],
+      "animals_positive": 40
+     },
+     "form": {
+      "mean": -0.005558073636955707,
+      "interval": [
+       -0.008587204979161446,
+       -0.002796102733989212
+      ],
+      "animals_positive": 12
+     },
+     "history_total": {
+      "mean": 0.0624154791432042,
+      "interval": [
+       0.04811963272080203,
+       0.07755670656972097
+      ],
+      "animals_positive": 43
+     },
+     "drift_total": {
+      "mean": 0.07065769268331865,
+      "interval": [
+       0.05566948642838721,
+       0.08618664031592213
+      ],
+      "animals_positive": 43
+     },
+     "switching_total": {
+      "mean": 0.06349443257095397,
+      "interval": [
+       0.04979213039694907,
+       0.07788502769914936
+      ],
+      "animals_positive": 42
+     }
+    },
+    "shares": {
+     "history_share_after_drift": {
+      "ratio_of_means": 0.15436426268301892,
+      "interval": [
+       0.1284080334554525,
+       0.1814139902264392
+      ]
+     },
+     "history_share_after_switching": {
+      "ratio_of_means": 0.18008202528684478,
+      "interval": [
+       0.14075092863433383,
+       0.22256217596790182
+      ]
+     }
+    }
+   },
+   "sensitivity": {
+    "chronological": {
+     "animals": 43,
+     "decisions": {
+      "state": true,
+      "history": true,
+      "form": "drift"
+     },
+     "gains": {
+      "state_drift": {
+       "mean": 0.022453800802422257,
+       "interval": [
+        0.017277643520666432,
+        0.02845454042234997
+       ],
+       "animals_positive": 43
+      },
+      "state_switching": {
+       "mean": 0.011385804914261452,
+       "interval": [
+        0.0075261866520492755,
+        0.015791663744587594
+       ],
+       "animals_positive": 36
+      },
+      "history_drift": {
+       "mean": 0.009265250488377466,
+       "interval": [
+        0.006746971651447259,
+        0.011988439001538625
+       ],
+       "animals_positive": 39
+      },
+      "history_switching": {
+       "mean": 0.010883477870080037,
+       "interval": [
+        0.008322005711086855,
+        0.013564185945695343
+       ],
+       "animals_positive": 40
+      },
+      "form": {
+       "mean": -0.011067995888160804,
+       "interval": [
+        -0.01513533146464461,
+        -0.0073628359383342366
+       ],
+       "animals_positive": 5
+      },
+      "history_total": {
+       "mean": 0.07771038322731004,
+       "interval": [
+        0.05559986858824549,
+        0.10314854181287206
+       ],
+       "animals_positive": 43
+      },
+      "drift_total": {
+       "mean": 0.09089893354135485,
+       "interval": [
+        0.06566378395896628,
+        0.12006330921204787
+       ],
+       "animals_positive": 43
+      },
+      "switching_total": {
+       "mean": 0.07821271027149149,
+       "interval": [
+        0.05537034633561054,
+        0.10485832652757471
+       ],
+       "animals_positive": 43
+      }
+     },
+     "shares": {
+      "history_share_after_drift": {
+       "ratio_of_means": 0.11922796032643095,
+       "interval": [
+        0.08965929338815402,
+        0.15699388018069013
+       ]
+      },
+      "history_share_after_switching": {
+       "ratio_of_means": 0.1400517848206315,
+       "interval": [
+        0.1066443784886602,
+        0.18719282477847926
+       ]
+      }
+     }
+    },
+    "without_largest_lab": {
+     "lab_removed": "angelakilab",
+     "animals": 20,
+     "decisions": {
+      "state": true,
+      "history": true,
+      "form": "drift"
+     },
+     "gains": {
+      "state_drift": {
+       "mean": 0.01745846314822699,
+       "interval": [
+        0.011705296250850896,
+        0.02364935050590398
+       ],
+       "animals_positive": 20
+      },
+      "state_switching": {
+       "mean": 0.011760789559213338,
+       "interval": [
+        0.00721616813644645,
+        0.01646544479707045
+       ],
+       "animals_positive": 18
+      },
+      "history_drift": {
+       "mean": 0.013655264349229524,
+       "interval": [
+        0.010009183050790734,
+        0.017804168441277995
+       ],
+       "animals_positive": 20
+      },
+      "history_switching": {
+       "mean": 0.01709067420020553,
+       "interval": [
+        0.012220407916027246,
+        0.022741413144426896
+       ],
+       "animals_positive": 20
+      },
+      "form": {
+       "mean": -0.005697673589013652,
+       "interval": [
+        -0.009914161286047834,
+        -0.002230885565950264
+       ],
+       "animals_positive": 4
+      },
+      "history_total": {
+       "mean": 0.07514220635284301,
+       "interval": [
+        0.051712494860050646,
+        0.10080667071130046
+       ],
+       "animals_positive": 20
+      },
+      "drift_total": {
+       "mean": 0.07894540515184048,
+       "interval": [
+        0.05404139838923654,
+        0.10564761104210363
+       ],
+       "animals_positive": 20
+      },
+      "switching_total": {
+       "mean": 0.06981232171185084,
+       "interval": [
+        0.04772056989724113,
+        0.09359251917969329
+       ],
+       "animals_positive": 19
+      }
+     },
+     "shares": {
+      "history_share_after_drift": {
+       "ratio_of_means": 0.18172562414668672,
+       "interval": [
+        0.14886884204443113,
+        0.2236531340197862
+       ]
+      },
+      "history_share_after_switching": {
+       "ratio_of_means": 0.22744440215068162,
+       "interval": [
+        0.18099964097159857,
+        0.2900666501022625
+       ]
+      }
+     }
+    }
+   },
+   "mean_nll": {
+    "fixed": 0.4276664231265413,
+    "history": 0.365250943983337,
+    "drift": 0.3570087304432227,
+    "drift_history": 0.34737401102527454,
+    "switching": 0.3641719905555873,
+    "switching_history": 0.3529320846622302
+   },
+   "best_model_counts": {
+    "fixed": 0,
+    "history": 0,
+    "drift": 1,
+    "drift_history": 30,
+    "switching": 1,
+    "switching_history": 11
+   },
+   "nonconverged_by_model": {
+    "fixed": 0,
+    "history": 0,
+    "drift": 0,
+    "drift_history": 0,
+    "switching": 0,
+    "switching_history": 0
+   },
+   "fitted_drift": {
+    "drift": {
+     "rho": [
+      0.9531563730735735,
+      0.9667279648407558,
+      0.9865853893403194
+     ],
+     "sd": [
+      1.1410507942985042,
+      1.5727303121171854,
+      1.900701709123369
+     ]
+    },
+    "drift_history": {
+     "rho": [
+      0.9913065283321563,
+      0.995311678932405,
+      0.9979869842439318
+     ],
+     "sd": [
+      0.6935513665759867,
+      0.8466263130399863,
+      1.0324585762283218
+     ]
+    }
+   },
+   "by_lab": {
+    "angelakilab": {
+     "animals": 23,
+     "state_drift": 0.018240819749223817,
+     "state_switching": 0.012804137374927192,
+     "history_drift": 0.006138593390746791,
+     "history_switching": 0.006152281278706166,
+     "form": -0.005436682374296625,
+     "history_total": 0.0513487598304748,
+     "drift_total": 0.06345098618895183,
+     "switching_total": 0.05800061592669583
+    },
+    "churchlandlab": {
+     "animals": 6,
+     "state_drift": 0.02184825680337234,
+     "state_switching": 0.010095201815416177,
+     "history_drift": 0.022584849009538815,
+     "history_switching": 0.028954158077852232,
+     "form": -0.011753054987956165,
+     "history_total": 0.12658984413756855,
+     "drift_total": 0.12585325193140207,
+     "switching_total": 0.10773088787513248
+    },
+    "cortexlab": {
+     "animals": 2,
+     "state_drift": 0.018317914511892103,
+     "state_switching": 0.010592217910319612,
+     "history_drift": 0.007809767045147603,
+     "history_switching": 0.011316726641822511,
+     "form": -0.00772569660157249,
+     "history_total": 0.04944405752141487,
+     "drift_total": 0.05995220498815937,
+     "switching_total": 0.04871954878991197
+    },
+    "danlab": {
+     "animals": 2,
+     "state_drift": 0.024979262659706264,
+     "state_switching": 0.020784984499846712,
+     "history_drift": 0.006293367913498438,
+     "history_switching": 0.008951399432778548,
+     "form": -0.004194278159859552,
+     "history_total": 0.08059295017134782,
+     "drift_total": 0.09927884491755565,
+     "switching_total": 0.09242653523841599
+    },
+    "mainenlab": {
+     "animals": 5,
+     "state_drift": 0.010652741693328648,
+     "state_switching": 0.011406354308188659,
+     "history_drift": 0.010617178855796749,
+     "history_switching": 0.012598654419315958,
+     "form": 0.0007536126148600109,
+     "history_total": 0.03386093003346334,
+     "drift_total": 0.03389649287099524,
+     "switching_total": 0.032668629922336045
+    },
+    "mrsicflogellab": {
+     "animals": 1,
+     "state_drift": 0.01517779841577449,
+     "state_switching": 0.014809089279926024,
+     "history_drift": 0.017377245218865023,
+     "history_switching": 0.018964553083827607,
+     "form": -0.0003687091358484662,
+     "history_total": 0.07114707452775315,
+     "drift_total": 0.06894762772466262,
+     "switching_total": 0.06699161072385157
+    },
+    "wittenlab": {
+     "animals": 2,
+     "state_drift": 0.02479547392339186,
+     "state_switching": 0.0173962103352166,
+     "history_drift": 0.015507218750056659,
+     "history_switching": 0.014422665573266436,
+     "form": -0.007399263588175262,
+     "history_total": 0.10518540589888023,
+     "drift_total": 0.11447366107221543,
+     "switching_total": 0.1081589506608304
+    },
+    "zadorlab": {
+     "animals": 2,
+     "state_drift": 0.006726456535953773,
+     "state_switching": 0.002628446990067257,
+     "history_drift": 0.003956173006051694,
+     "history_switching": 0.008374563530427398,
+     "form": -0.004098009545886516,
+     "history_total": 0.016204255176546778,
+     "drift_total": 0.018974538706448857,
+     "switching_total": 0.010458138636186637
+    }
+   }
+  },
+  "block_lag": {
+   "animals": 43,
+   "mean": -0.018029718521201363,
+   "interval_95": [
+    -0.028463967338451707,
+    -0.008444735028665188
+   ],
+   "late_mean": 0.03501380676409574,
+   "development_mean": -0.024
+  }
+ },
+ "totals": {
+  "rt_trials": 528336,
+  "omissions": 1219,
+  "block_changes": 9448
+ },
+ "nonconverged_state_animals": 0,
+ "plan_sha256": "c5f09792adba8188bdb3457e2c0a361d359a6537afe13a7f7cd7b75ecc0023cd"
+}

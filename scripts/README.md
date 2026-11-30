@@ -25,6 +25,7 @@ Reports: [protocol](../docs/DEEP_REFERENCE_PROTOCOL.md) ·
 [within-animal comparison](../docs/WITHIN_ANIMAL_COMPARISON.md) ·
 [state predictions](../docs/STATE_PREDICTIONS.md) ·
 [confirmation protocol](../docs/CONFIRMATION_PROTOCOL.md) ·
+[confirmation result](../docs/CONFIRMATION.md) ·
 [first look](../docs/DEEP_EXPLORATION.md) ·
 [sensitivity](../docs/VARIANT_SENSITIVITY.md) ·
 [outcome split](../docs/OUTCOME_SPLIT.md).

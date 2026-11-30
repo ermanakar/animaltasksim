@@ -95,8 +95,7 @@ The project now asks how much of choice behaviour is explained by slowly
 changing latent state within each animal, and what remains for trial history
 afterwards. Fixed, drifting and switching models are compared on held-out
 sessions of the same animals, with recovery checks first and a confirmation
-cohort of untouched animals last. This is exploratory so far; no state model
-has been fitted to the deep data. [Research plan](docs/RESEARCH_PLAN.md).
+cohort of untouched animals last. [Research plan](docs/RESEARCH_PLAN.md).
 
 Milestone 1 is complete: the deep reference is converted to schema-valid
 trials with structural rules only, and its gate passed (104 shared sessions,
@@ -133,6 +132,17 @@ smaller than the size fixed in advance. These are associations, and the state
 estimate is built from recent choices, so they do not yet show a hidden
 variable separate from the choice pattern.
 [Report](docs/STATE_PREDICTIONS.md).
+
+Milestone 5 tested the same claims once, under a protocol frozen beforehand,
+on 43 mice whose trials the project had never downloaded. **All five claims
+were confirmed** at the 99% level: a slow latent state improves held-out
+prediction beyond trial history (17.9 × 10⁻³ nats per trial, 43 of 43
+animals), trial history improves it beyond the state (9.6, 42 of 43), and the
+three response-time and omission predictions hold. The omission result is not
+robust to removing the largest lab. This is an internal confirmation on the
+same public dataset and labs, not an independent experiment, and it concerns
+prediction, not a named internal state.
+[Report](docs/CONFIRMATION.md).
 
 ## Start here
 
