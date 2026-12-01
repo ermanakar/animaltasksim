@@ -1,0 +1,90 @@
+{
+ "passed": true,
+ "sets": {
+  "null": {
+   "p1_congruence": {
+    "animals": 43,
+    "mean": 0.0007091087500301959,
+    "interval": [
+     -0.003397801706701378,
+     0.004720563858165549
+    ],
+    "animals_in_predicted_direction": 20,
+    "reading": "not supported at the size of interest"
+   },
+   "p2_magnitude": {
+    "animals": 43,
+    "mean": -0.0005766106857825543,
+    "interval": [
+     -0.013246891416743964,
+     0.011448725748996719
+    ],
+    "animals_in_predicted_direction": 23,
+    "reading": "not supported at the size of interest"
+   },
+   "p3_omission": {
+    "animals": 42,
+    "mean": 0.0003385864146635103,
+    "interval": [
+     -0.00830382699456022,
+     0.00890880659729447
+    ],
+    "animals_in_predicted_direction": 24,
+    "reading": "not supported at the size of interest"
+   },
+   "d1_block_lag": {
+    "animals": 43,
+    "mean": 0.0007032809386505825,
+    "interval": [
+     -0.0028694498755309225,
+     0.004238540543850531
+    ],
+    "animals_in_predicted_direction": 25,
+    "reading": "not supported at the size of interest"
+   }
+  },
+  "effect": {
+   "p1_congruence": {
+    "animals": 43,
+    "mean": -0.059267274106881734,
+    "interval": [
+     -0.06401795875510297,
+     -0.05490946872804069
+    ],
+    "animals_in_predicted_direction": 43,
+    "reading": "supported"
+   },
+   "p2_magnitude": {
+    "animals": 43,
+    "mean": 0.03220171306068314,
+    "interval": [
+     0.020315427848892943,
+     0.04187491825509532
+    ],
+    "animals_in_predicted_direction": 40,
+    "reading": "supported"
+   },
+   "p3_omission": {
+    "animals": 43,
+    "mean": 0.04267373817770594,
+    "interval": [
+     0.032355711253782636,
+     0.05329722549565685
+    ],
+    "animals_in_predicted_direction": 38,
+    "reading": "supported"
+   },
+   "d1_block_lag": {
+    "animals": 43,
+    "mean": 0.0017898703309970178,
+    "interval": [
+     -0.001389378665993216,
+     0.005104763433687962
+    ],
+    "animals_in_predicted_direction": 23,
+    "reading": "not supported at the size of interest"
+   }
+  }
+ },
+ "plan_sha256": "c5f09792adba8188bdb3457e2c0a361d359a6537afe13a7f7cd7b75ecc0023cd"
+}

@@ -10,6 +10,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## November 30 — confirmation result
+
+- Added `docs/CONFIRMATION.md` and the snapshots
+  `docs/results/confirmation_v1*.{json,csv}`. The frozen protocol was run once
+  on 43 untouched animals; all five claims read confirmed, one (P3) not
+  robust. See [FINDINGS.md](FINDINGS.md).
+
 ## November 27 — confirmation protocol frozen
 
 - The `plan` stage recorded the hashes of `docs/CONFIRMATION_PROTOCOL.md`, the

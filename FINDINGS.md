@@ -1228,3 +1228,31 @@ runs of same-side choices, so "slower and more omissions during one-sided
 runs" describes the result equally well. The block-lag concern raised after
 milestone 3 is reduced, not removed.
 [Report](docs/STATE_PREDICTIONS.md).
+
+### Milestone 5: confirmed on untouched animals (November 30, 2026)
+
+Confirmatory, internally frozen. The claims of milestones 3 and 4 were tested
+once on 43 mice (855 sessions planned, 833 usable, eight labs) whose trials
+the project had never downloaded, with the same code and settings. The
+protocol, code and cohort were hashed on November 27, before the download.
+All four run conditions held: 43 eligible animals, no fit unconverged, 81-state
+change 1.5 × 10⁻⁴, synthetic method check passed. 99% bootstrap intervals.
+
+- **C1 confirmed.** State beyond history: 0.0179 [0.0136, 0.0225] with drift
+  (43 of 43 animals), 0.0123 [0.0086, 0.0161] with switching.
+- **C2 confirmed.** History beyond state: 0.0096 [0.0067, 0.0130] and
+  0.0112 [0.0071, 0.0161].
+- **P1 confirmed.** −0.074 [−0.107, −0.042] (37 of 43).
+- **P2 confirmed.** 0.179 [0.119, 0.240] (37 of 43).
+- **P3 confirmed, not robust.** 0.097 [0.029, 0.165] (21 of 26 animals with
+  enough omissions); without the largest lab 0.034 [−0.086, 0.154] on ten
+  animals, not confirmed.
+- C1, C2, P1 and P2 keep their reading without the largest lab; C1 and C2
+  keep it in the chronological split.
+
+Sizes are close to development. Reported without a claim: drift scored better
+than switching (−0.0056 [−0.0086, −0.0028], 95%), and the block-change lag was
+again small (−0.018). The result concerns prediction on the same public
+dataset and labs; it does not show a named internal state, and the project has
+no untouched animals left for this question.
+[Report](docs/CONFIRMATION.md).
