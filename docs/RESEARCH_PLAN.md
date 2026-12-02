@@ -132,6 +132,19 @@ that fails its gate stops the sequence; the failure is the result.
 6. **Consequences for agents.** Only after milestone 3: define state-level
    fingerprints and ask whether any agent reproduces them. Until then no
    architecture is changed to target a state-level result.
+   **Protocol drafted and pipeline built, December 1; not frozen, no agent
+   analysed.** Four fingerprints from the confirmed claims; three existing
+   agents play the confirmation animals' schedules and are analysed as the
+   mice were.
+   [Protocol](AGENT_STATE_FINGERPRINTS_PROTOCOL.md).
+
+7. **Sharper analysis.** Decided December 1: milestone 6 keeps the confirmed
+   analysis unchanged so that agents and mice are measured the same way; the
+   analysis itself is improved afterwards, under its own protocol. Leads, in
+   order: separating a latent bias from runs of same-side choices; drift
+   against switching; a joint account of choice and response time; state
+   carried across sessions. No untouched animals remain, so any new analysis
+   of mice is exploratory until new data exist.
 
 ## Decision rules
 

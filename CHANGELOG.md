@@ -10,6 +10,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## December 1 — agent fingerprints protocol (draft)
+
+- Added `docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md` for milestone 6 (draft
+  until hashed by the `plan` stage), `scripts/agent_state_fingerprints.py`
+  and `eval/agent_fingerprints.py`. No agent has been analysed.
+- `IBL2AFCConfig` gained `schedule`, default `None`: when set, the
+  environment replays the given contrasts, block probabilities and rewarded
+  sides instead of sampling them. Default behaviour is unchanged.
+
 ## November 30 — confirmation result
 
 - Added `docs/CONFIRMATION.md` and the snapshots

@@ -100,11 +100,22 @@ class IBL2AFCConfig:
     log_path: Path | None = None
     agent: AgentMetadata = field(default_factory=AgentMetadata)
     seed: int | None = None
+    # Replay, off by default: one (signed contrast, p_right, rewarded side as +1 right / -1 left) per trial.
+    # When set, stimuli and blocks come from it instead of being sampled.
+    schedule: tuple[tuple[float, float, int], ...] | None = None
 
     def __post_init__(self) -> None:
         ensure_phase_names(self.phase_schedule)
         if self.trials_per_episode <= 0:
             raise ValueError("trials_per_episode must be positive")
+        if self.schedule is not None:
+            if len(self.schedule) != self.trials_per_episode:
+                raise ValueError("schedule must have one entry per trial of the episode")
+            for contrast, p_right, target in self.schedule:
+                if not (-1.0 <= contrast <= 1.0 and 0.0 <= p_right <= 1.0 and target in (-1, 1)):
+                    raise ValueError("invalid schedule entry")
+                if contrast != 0 and (contrast > 0) != (target > 0):
+                    raise ValueError("schedule target disagrees with the sign of its contrast")
         if self.step_ms <= 0:
             raise ValueError("step_ms must be positive")
         _validate_contrasts(self.contrast_set)
@@ -253,16 +264,23 @@ class IBL2AFCEnv(Env):
         return self._build_observation(), self._default_info()
 
     def _start_new_trial(self) -> None:
-        block = self.config.block_sequence[self._block_index]
-        self._block_prior = block.p_right
-        magnitude = float(self._rng.choice(self._contrast_magnitudes)) if self._rng else 0.0
-        side = "right" if self._rng.random() < block.p_right else "left"
-        self._target_action = ACTION_RIGHT if side == "right" else ACTION_LEFT
-        sign = 1.0 if side == "right" else -1.0
-        contrast_value = magnitude * sign
-        if magnitude == 0.0:
-            contrast_value = 0.0
-            side = "none"
+        if self.config.schedule is not None:
+            contrast_value, p_right, target = self.config.schedule[self._trial_index]
+            contrast_value = float(contrast_value)
+            self._block_prior = float(p_right)
+            self._target_action = ACTION_RIGHT if target > 0 else ACTION_LEFT
+            side = "none" if contrast_value == 0.0 else ("right" if target > 0 else "left")
+        else:
+            block = self.config.block_sequence[self._block_index]
+            self._block_prior = block.p_right
+            magnitude = float(self._rng.choice(self._contrast_magnitudes)) if self._rng else 0.0
+            side = "right" if self._rng.random() < block.p_right else "left"
+            self._target_action = ACTION_RIGHT if side == "right" else ACTION_LEFT
+            sign = 1.0 if side == "right" else -1.0
+            contrast_value = magnitude * sign
+            if magnitude == 0.0:
+                contrast_value = 0.0
+                side = "none"
         self._stimulus = {"contrast": contrast_value, "side": side}
         self._phase_index = 0
         self._phase_step = 0
