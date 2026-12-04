@@ -1,0 +1,186 @@
+{
+ "frozen": "2026-12-04",
+ "code_commit": "4dbf490",
+ "plan_sha256": "ede747dbbaf01db162b27f5b4565dbb8a529a6d25f3d56f514e11001f6821ab2",
+ "note": "Frozen before any agent was run on the schedules or analysed.",
+ "plan": {
+  "status": "exploratory, internally frozen: existing agents on the confirmation animals' schedules",
+  "protocol": "docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md",
+  "protocol_sha256": "1cb86ba037aa87c4de5f134911a76aff33d8ae1e139df468b65e4d2e8a9a1989",
+  "agents": [
+   "flagship",
+   "sticky_glm",
+   "bayes_observer"
+  ],
+  "seeds": [
+   42,
+   123,
+   456,
+   789,
+   1337
+  ],
+  "agent_files_sha256": {
+   "runs/20260215_ibl_stickyq_v2/config.json": "965657bb6e3b89c89121b775de12a4c0b52919cc258c56bfdfb94d4ce9b37362",
+   "runs/contrast_fix_5seed/seed42/model.pt": "a606b6afdf0fcc54168c05360b6031f68840f108845592522a76140860908818",
+   "runs/contrast_fix_5seed/seed42/config.json": "10edb476cd8e8cbe8b98b9f02f6fcc885a53a1b2560ccfa7da6fbadd3279d57c",
+   "runs/contrast_fix_5seed/seed123/model.pt": "ae4f702bdc9b226a2910af4f3b293bd3c0ad49a6ed3b49d72a6e9866504d92fd",
+   "runs/contrast_fix_5seed/seed123/config.json": "8d340faaf375e6e83dbeacb64e0abd344dc4d4a38793a2bec87be7a36ba4a4a1",
+   "runs/contrast_fix_5seed/seed456/model.pt": "b04fa8884e315a83ef21a81ebd548acde18551f0407e998e8a1cbfee09d33dfd",
+   "runs/contrast_fix_5seed/seed456/config.json": "dcec34669181acf27892526d5e1366d03f106745108605bfc000423f961ce2a0",
+   "runs/contrast_fix_5seed/seed789/model.pt": "e274fb00a1642396a8ce53cc8fe9943e8e7e86baf586122b8e28f45dfe197a42",
+   "runs/contrast_fix_5seed/seed789/config.json": "be54a47d7843f20051fee421fc4201a317e5ffbc7567c15943e735c9a6960ba6",
+   "runs/contrast_fix_5seed/seed1337/model.pt": "be46a7f4cc66d93280a2f13d0e97d77efa00ab245e0ec9b27a1c2db05517dd13",
+   "runs/contrast_fix_5seed/seed1337/config.json": "c042d7e956e008d31e9802e103fb0e2eb66bb57aae9a74a22f9ebb807d384d5e"
+  },
+  "schedules": {
+   "source_manifest_sha256": "e115b6c4091876b01d18801e6c56de1db34b28c36a34356f74535d232dd94a91",
+   "sha256": "5b1064575be3e3cfbd5270b0f10883d0c027a0eff6c415466f8055f50343da26",
+   "animals": 43,
+   "sessions": 833,
+   "trials": 580948
+  },
+  "fingerprints": {
+   "f1_state_beyond_history": [
+    "score",
+    [
+     "state_drift",
+     "state_switching"
+    ],
+    "any"
+   ],
+   "f2_history_beyond_state": [
+    "score",
+    [
+     "history_drift",
+     "history_switching"
+    ],
+    "all"
+   ],
+   "f3_congruence": [
+    "state",
+    [
+     "p1_congruence"
+    ],
+    "all"
+   ],
+   "f4_magnitude": [
+    "state",
+    [
+     "p2_magnitude"
+    ],
+    "all"
+   ]
+  },
+  "level": 0.99,
+  "delta": 0.001,
+  "sizes_of_interest": {
+   "p1_congruence": 0.02,
+   "p2_magnitude": 0.02
+  },
+  "directions": {
+   "p1_congruence": -1,
+   "p2_magnitude": 1
+  },
+  "mouse": {
+   "state_drift": {
+    "animals": 43,
+    "mean": 0.017876930232558142,
+    "low": 0.0060176000000000006,
+    "high": 0.0349656
+   },
+   "state_switching": {
+    "animals": 43,
+    "mean": 0.012318883720930231,
+    "low": 0.0007715999999999834,
+    "high": 0.026195200000000016
+   },
+   "history_drift": {
+    "animals": 43,
+    "mean": 0.009634720930232559,
+    "low": 0.002494799999999997,
+    "high": 0.018875800000000033
+   },
+   "history_switching": {
+    "animals": 43,
+    "mean": 0.01123988372093023,
+    "low": 0.001501399999999975,
+    "high": 0.020437000000000007
+   },
+   "p1_congruence": {
+    "animals": 43,
+    "mean": -0.07427582041333088,
+    "low": -0.17033601708447837,
+    "high": 0.013852537481516766
+   },
+   "p2_magnitude": {
+    "animals": 43,
+    "mean": 0.179245219766737,
+    "low": -0.006268972345187983,
+    "high": 0.39842734578020267
+   }
+  },
+  "mouse_sha256": {
+   "docs/results/confirmation_v1_subject_scores.csv": "cdf1780dfc275bafc301deaa7477ca62a0f0b7937590bc3d21a3dea9e3c470ac",
+   "docs/results/confirmation_v1_subject_values.csv": "9a998d626a6987d9f19555292e17260955bef90bce94b0b881843ef014646e1a"
+  },
+  "players": {
+   "history_only": [
+    false,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "drift_and_history": [
+    true,
+    [
+     -0.1,
+     0.2
+    ]
+   ]
+  },
+  "jobs": {
+   "alternating": [
+    "alternating",
+    41,
+    [
+     "fixed",
+     "history",
+     "drift",
+     "drift_history",
+     "switching",
+     "switching_history"
+    ]
+   ],
+   "alternating_states81": [
+    "alternating",
+    81,
+    [
+     "drift",
+     "drift_history"
+    ]
+   ]
+  },
+  "minimum_accuracy": 0.8,
+  "seeds_needed": 4,
+  "min_trials": 150,
+  "maxiter": 5000,
+  "resamples": 10000,
+  "seed": 20261201,
+  "code_sha256": {
+   "scripts/agent_state_fingerprints.py": "5a53d73d20b2ce7baa8003adbac8800d1ef5cc312a1069f6282811aec6416eaa",
+   "eval/agent_fingerprints.py": "505fb210d5ba726f601fe178d5a118e6c2306f1d206df09bc225592e320de6a1",
+   "scripts/compare_within_animal.py": "b3cef33b4dfb59dee452b5723f5bf0c94e21347f08f1b79bb943be3f28779459",
+   "scripts/predict_from_state.py": "8e1127c2c82f78d7ef3394ca0f6efc37eda456f7edbf84c9dd833153745d3e55",
+   "eval/within_animal.py": "b287f4e6774301f4a8e384a74486f190a8d190a8f5bc5f824a90f7bde89e92cd",
+   "eval/within_animal_recovery.py": "42388cb21041bfeb2ccb6fa5f273d4675aeb5a563fa4c8fb7424461b2f757dc2",
+   "eval/within_animal_state.py": "78004824acb83329afaa1818cc8aa2b383c08323d8329d7a84b224b1d50b96c6",
+   "envs/ibl_2afc.py": "cb284af2a637dd472cc0ecfedd21d9e0c97cf8767fa7007d40ae3a9b956c6376",
+   "agents/hybrid_trainer.py": "3fa0bf9121f0ed8bc3ee4e76b405cd0315441a4b46d36c6c487b7d4ae0806f0b",
+   "agents/hybrid_model.py": "9c9e9bfa9b91899751891325b4ec2a2165320b701f6803f6592ce4f2a5f946fa",
+   "agents/hybrid_config.py": "aac6293f6c4c5f32dd6e56e0a94d7211f9258308acb203ae411ea01a44f52cc9",
+   "agents/sticky_q.py": "c8f78baaabb1a36aa3e2ccc5922a639b68ed3ef27b6f72cb37310b75a4b47143",
+   "agents/bayes_observer.py": "99eac9ec4e751403e08fa665b2d85122e806c70a7606da3befd44b9592af436a"
+  }
+ }
+}
