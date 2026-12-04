@@ -10,6 +10,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## December 4 — agent fingerprints protocol frozen
+
+- The `plan` stage recorded the hashes of
+  `docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md`, the code, the saved agent files
+  and the 43 schedules (`docs/results/agent_fingerprints_freeze_2026-12-04.json`).
+  The protocol is no longer edited. No agent had been run or analysed.
+
 ## December 1 — agent fingerprints protocol (draft)
 
 - Added `docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md` for milestone 6 (draft
