@@ -28,6 +28,7 @@ Reports: [protocol](../docs/DEEP_REFERENCE_PROTOCOL.md) ·
 [confirmation protocol](../docs/CONFIRMATION_PROTOCOL.md) ·
 [confirmation result](../docs/CONFIRMATION.md) ·
 [agent fingerprints protocol](../docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md) ·
+[agent fingerprints result](../docs/AGENT_STATE_FINGERPRINTS.md) ·
 [first look](../docs/DEEP_EXPLORATION.md) ·
 [sensitivity](../docs/VARIANT_SENSITIVITY.md) ·
 [outcome split](../docs/OUTCOME_SPLIT.md).

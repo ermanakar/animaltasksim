@@ -144,6 +144,18 @@ same public dataset and labs, not an independent experiment, and it concerns
 prediction, not a named internal state.
 [Report](docs/CONFIRMATION.md).
 
+Milestone 6 asked whether three existing agents show the same properties when
+they play the schedules of those 43 mice and are analysed in the same way.
+**None reproduces the slow state.** The gain from a drifting side bias beyond
+trial history is zero in the flagship hybrid agent, the sticky GLM and the
+Bayesian observer (17.9 × 10⁻³ in mice). A switching state adds a little in
+the first two, for a reason not yet established. The flagship depends on
+trial history about six times more than mice do once a state is allowed
+for. Its response-time readings turned out not to be interpretable, through a
+gap in the frozen rule that the report describes. Exploratory; no agent was
+retrained.
+[Report](docs/AGENT_STATE_FINGERPRINTS.md).
+
 ## Start here
 
 ```bash
@@ -170,7 +182,7 @@ or model training. The existing scored cohort is protected against overwrite.
 
 | Area | Status |
 |---|---|
-| Deep IBL reference and within-animal state models | Active: exploratory comparison done (state and history both detected); non-choice predictions next |
+| Deep IBL reference and within-animal state models | Active: state and history confirmed on untouched mice; no existing agent reproduces the slow state; sharper analysis next |
 | Evidence-dependent history | Replicated and small; not pursued further on its own |
 | Trial logging, schema, metrics, tests | Shared scientific infrastructure |
 | Sticky-Q, Bayes, DDM, PPO, Hybrid, R-DDM | Retained comparison implementations; no new calibration sweeps planned |
