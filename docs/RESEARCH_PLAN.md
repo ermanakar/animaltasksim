@@ -138,7 +138,15 @@ that fails its gate stops the sequence; the failure is the result.
    Four fingerprints from the confirmed claims; three existing
    agents play the confirmation animals' schedules and are analysed as the
    mice were.
-   [Protocol](AGENT_STATE_FINGERPRINTS_PROTOCOL.md).
+   **Run once, December 7–8: no agent reproduces the slow state.** The
+   drifting state adds nothing beyond history in any of the 15 agent seeds.
+   A switching state adds a little in the flagship and the sticky GLM, cause
+   not established. The flagship's history dependence is about six times
+   the mouse size once a state is allowed for. Its response-time readings
+   are not interpretable: the frozen rule read them although the drift form
+   found no state. That gap is recorded, not repaired.
+   [Protocol](AGENT_STATE_FINGERPRINTS_PROTOCOL.md) ·
+   [report](AGENT_STATE_FINGERPRINTS.md).
 
 7. **Sharper analysis.** Decided December 1: milestone 6 keeps the confirmed
    analysis unchanged so that agents and mice are measured the same way; the

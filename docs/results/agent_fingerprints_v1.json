@@ -1,0 +1,2300 @@
+{
+ "status": "exploratory, internally frozen: existing agents on the confirmation animals' schedules",
+ "level": 0.99,
+ "mouse": {
+  "state_drift": {
+   "animals": 43,
+   "mean": 0.017876930232558142,
+   "low": 0.0060176000000000006,
+   "high": 0.0349656
+  },
+  "state_switching": {
+   "animals": 43,
+   "mean": 0.012318883720930231,
+   "low": 0.0007715999999999834,
+   "high": 0.026195200000000016
+  },
+  "history_drift": {
+   "animals": 43,
+   "mean": 0.009634720930232559,
+   "low": 0.002494799999999997,
+   "high": 0.018875800000000033
+  },
+  "history_switching": {
+   "animals": 43,
+   "mean": 0.01123988372093023,
+   "low": 0.001501399999999975,
+   "high": 0.020437000000000007
+  },
+  "p1_congruence": {
+   "animals": 43,
+   "mean": -0.07427582041333088,
+   "low": -0.17033601708447837,
+   "high": 0.013852537481516766
+  },
+  "p2_magnitude": {
+   "animals": 43,
+   "mean": 0.179245219766737,
+   "low": -0.006268972345187983,
+   "high": 0.39842734578020267
+  }
+ },
+ "agents": {
+  "flagship": {
+   "seeds": {
+    "42": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 1.7810978784654634e-06,
+      "strong_contrast_accuracy": 0.9707125809751108,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": 2.370992109525658e-05,
+         "interval": [
+          -5.127966480632955e-06,
+          0.0001018386468323883
+         ],
+         "animals_in_mouse_direction": 26,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.0046537589598969606,
+         "interval": [
+          0.0037749965039111572,
+          0.005553073224602112
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, too strong",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.06554421325053927,
+         "interval": [
+          0.06389605844751245,
+          0.06728484243748191
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.06490444060126932,
+         "interval": [
+          0.06310340833693394,
+          0.06687090260429603
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p1_congruence": {
+         "animals": 43,
+         "mean": -6930.774179600021,
+         "interval": [
+          -10988.970803887103,
+          -3150.6849308958303
+         ],
+         "animals_in_mouse_direction": 30,
+         "mouse": {
+          "animals": 43,
+          "mean": -0.07427582041333088,
+          "low": -0.17033601708447837,
+          "high": 0.013852537481516766
+         }
+        }
+       }
+      },
+      "f4_magnitude": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p2_magnitude": {
+         "animals": 43,
+         "mean": 28497.03564010814,
+         "interval": [
+          22094.844879968565,
+          35096.16584612673
+         ],
+         "animals_in_mouse_direction": 42,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.179245219766737,
+          "low": -0.006268972345187983,
+          "high": 0.39842734578020267
+         }
+        }
+       }
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.3901694626316388,
+       "history": 0.3082626549336359,
+       "drift": 0.3737831582630799,
+       "drift_history": 0.3082389450125407,
+       "switching": 0.3685133365750082,
+       "switching_history": 0.30360889597373897
+      },
+      "gain_over_fixed": {
+       "history": 0.08190680769800288,
+       "drift": 0.016386304368558858,
+       "switching": 0.021656126056630524
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         1.3873303252460023,
+         1.4500364631919136,
+         1.5297834279372156
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9,
+         0.9,
+         0.902016356020998
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.001
+        ]
+       }
+      }
+     }
+    },
+    "123": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 1.7805757578396593e-06,
+      "strong_contrast_accuracy": 0.970618820320491,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -2.4597964286338995e-05,
+         "interval": [
+          -5.618614940933034e-05,
+          -3.327477813754065e-06
+         ],
+         "animals_in_mouse_direction": 19,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.0029345989467634264,
+         "interval": [
+          0.002238716674673037,
+          0.00366110754007723
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, too strong",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.05157425936153348,
+         "interval": [
+          0.05012589693266487,
+          0.053066646038361524
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.052230421796009986,
+         "interval": [
+          0.050111369777124014,
+          0.054727703334601877
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p1_congruence": {
+         "animals": 43,
+         "mean": -7971.388981399083,
+         "interval": [
+          -15102.791192746443,
+          -2044.9353019802713
+         ],
+         "animals_in_mouse_direction": 31,
+         "mouse": {
+          "animals": 43,
+          "mean": -0.07427582041333088,
+          "low": -0.17033601708447837,
+          "high": 0.013852537481516766
+         }
+        }
+       }
+      },
+      "f4_magnitude": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p2_magnitude": {
+         "animals": 43,
+         "mean": 7448.86141050623,
+         "interval": [
+          2062.7896686578374,
+          12899.378176846694
+         ],
+         "animals_in_mouse_direction": 36,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.179245219766737,
+          "low": -0.006268972345187983,
+          "high": 0.39842734578020267
+         }
+        }
+       }
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.3689943534188273,
+       "history": 0.3072044256502181,
+       "drift": 0.3588032829760379,
+       "drift_history": 0.30722902361450444,
+       "switching": 0.35650024849946466,
+       "switching_history": 0.3042698267034547
+      },
+      "gain_over_fixed": {
+       "history": 0.06178992776860917,
+       "drift": 0.01019107044278936,
+       "switching": 0.01249410491936261
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         1.0608909186359505,
+         1.1839808995921346,
+         1.220549967706177
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9,
+         0.9023325829000495,
+         0.9283528638725823
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.02020957305126012
+        ]
+       }
+      }
+     }
+    },
+    "456": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 1.6867494003822858e-06,
+      "strong_contrast_accuracy": 0.9689737470167065,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -1.6332384808376416e-05,
+         "interval": [
+          -4.211439076175503e-05,
+          5.611864687884721e-07
+         ],
+         "animals_in_mouse_direction": 26,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.0030716629990840513,
+         "interval": [
+          0.002391861914983067,
+          0.003759426687212041
+         ],
+         "animals_in_mouse_direction": 42,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, too strong",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.061988449776370295,
+         "interval": [
+          0.060234844543191876,
+          0.06377486256046815
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.05803632732124431,
+         "interval": [
+          0.05550314448422539,
+          0.0609465600476469
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p1_congruence": {
+         "animals": 43,
+         "mean": -9218.686709728465,
+         "interval": [
+          -16135.150596085643,
+          -2604.520829990196
+         ],
+         "animals_in_mouse_direction": 30,
+         "mouse": {
+          "animals": 43,
+          "mean": -0.07427582041333088,
+          "low": -0.17033601708447837,
+          "high": 0.013852537481516766
+         }
+        }
+       }
+      },
+      "f4_magnitude": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p2_magnitude": {
+         "animals": 43,
+         "mean": 24338.947570469787,
+         "interval": [
+          16730.366680765634,
+          32780.481271592726
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.179245219766737,
+          "low": -0.006268972345187983,
+          "high": 0.39842734578020267
+         }
+        }
+       }
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.3945565911873461,
+       "history": 0.31898444832584777,
+       "drift": 0.38098923048702643,
+       "drift_history": 0.31900078071065613,
+       "switching": 0.373949112648008,
+       "switching_history": 0.31591278532676365
+      },
+      "gain_over_fixed": {
+       "history": 0.07557214286149841,
+       "drift": 0.013567360700319752,
+       "switching": 0.020607478539338146
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         1.2203817820064866,
+         1.3131368651748292,
+         1.4043481011093133
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9,
+         0.9025265108373988,
+         0.912838633922952
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.001
+        ]
+       }
+      }
+     }
+    },
+    "789": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 5.72749157564383e-06,
+      "strong_contrast_accuracy": 0.971164336856461,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -2.149042976160871e-05,
+         "interval": [
+          -5.191673507724345e-05,
+          -2.5814318245372697e-07
+         ],
+         "animals_in_mouse_direction": 21,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.002794033641714918,
+         "interval": [
+          0.002157628264761729,
+          0.0034108077343409163
+         ],
+         "animals_in_mouse_direction": 40,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, too strong",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.04813671586301972,
+         "interval": [
+          0.04656921018904802,
+          0.04969110308062906
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.04884407671398041,
+         "interval": [
+          0.04708872107173752,
+          0.05088843772472694
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p1_congruence": {
+         "animals": 43,
+         "mean": -6207.136786727553,
+         "interval": [
+          -10448.484116536105,
+          -1902.33663154966
+         ],
+         "animals_in_mouse_direction": 31,
+         "mouse": {
+          "animals": 43,
+          "mean": -0.07427582041333088,
+          "low": -0.17033601708447837,
+          "high": 0.013852537481516766
+         }
+        }
+       }
+      },
+      "f4_magnitude": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p2_magnitude": {
+         "animals": 43,
+         "mean": 13587.942040434727,
+         "interval": [
+          8376.458347627402,
+          19544.331275301058
+         ],
+         "animals_in_mouse_direction": 37,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.179245219766737,
+          "low": -0.006268972345187983,
+          "high": 0.39842734578020267
+         }
+        }
+       }
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.3639059380910225,
+       "history": 0.30576653307675855,
+       "drift": 0.35392473936953983,
+       "drift_history": 0.3057880235065201,
+       "switching": 0.351816576149024,
+       "switching_history": 0.3029724994350436
+      },
+      "gain_over_fixed": {
+       "history": 0.05813940501426388,
+       "drift": 0.009981198721482558,
+       "switching": 0.012089361941998389
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         1.0839082992727402,
+         1.1540942891142336,
+         1.1791996848479502
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9007628894456413,
+         0.9022888594411655,
+         0.9163192275093056
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.001
+        ]
+       }
+      }
+     }
+    },
+    "1337": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 6.761853511733988e-06,
+      "strong_contrast_accuracy": 0.9698687350835322,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": 6.578443441088736e-06,
+         "interval": [
+          -3.0747512013100065e-05,
+          5.931141692786055e-05
+         ],
+         "animals_in_mouse_direction": 25,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.002101229458083034,
+         "interval": [
+          0.0014962284264301963,
+          0.002761395470031154
+         ],
+         "animals_in_mouse_direction": 38,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, too strong",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.04935644234666104,
+         "interval": [
+          0.04819963971376142,
+          0.05057526736979722
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.04716296088218753,
+         "interval": [
+          0.04524644846601794,
+          0.049373916360255836
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p1_congruence": {
+         "animals": 43,
+         "mean": -9666.731074986556,
+         "interval": [
+          -14350.03661222034,
+          -5163.551072229596
+         ],
+         "animals_in_mouse_direction": 37,
+         "mouse": {
+          "animals": 43,
+          "mean": -0.07427582041333088,
+          "low": -0.17033601708447837,
+          "high": 0.013852537481516766
+         }
+        }
+       }
+      },
+      "f4_magnitude": {
+       "reading": "present, too strong",
+       "quantities": {
+        "p2_magnitude": {
+         "animals": 43,
+         "mean": 5200.9074630152145,
+         "interval": [
+          765.2859088718891,
+          10021.798907051387
+         ],
+         "animals_in_mouse_direction": 26,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.179245219766737,
+          "low": -0.006268972345187983,
+          "high": 0.39842734578020267
+         }
+        }
+       }
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.38347628486130464,
+       "history": 0.3221713042987743,
+       "drift": 0.37152116820199416,
+       "drift_history": 0.3221647258553331,
+       "switching": 0.36723303572287874,
+       "switching_history": 0.3200700748406912
+      },
+      "gain_over_fixed": {
+       "history": 0.06130498056253043,
+       "drift": 0.011955116659310476,
+       "switching": 0.016243249138425935
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         1.175136506890211,
+         1.2512305970229884,
+         1.3234694875082889
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9000274115515918,
+         0.9042855295708745,
+         0.9350939901005146
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.0456498933228771
+        ]
+       }
+      }
+     }
+    }
+   },
+   "by_seed": {
+    "f1_state_beyond_history": [
+     "present, too weak",
+     "present, too weak",
+     "present, too weak",
+     "present, too weak",
+     "present, too weak"
+    ],
+    "f2_history_beyond_state": [
+     "present, too strong",
+     "present, too strong",
+     "present, too strong",
+     "present, too strong",
+     "present, too strong"
+    ],
+    "f3_congruence": [
+     "present, too strong",
+     "present, too strong",
+     "present, too strong",
+     "present, too strong",
+     "present, too strong"
+    ],
+    "f4_magnitude": [
+     "present, too strong",
+     "present, too strong",
+     "present, too strong",
+     "present, too strong",
+     "present, too strong"
+    ]
+   },
+   "reading": {
+    "f1_state_beyond_history": "present, too weak",
+    "f2_history_beyond_state": "present, too strong",
+    "f3_congruence": "present, too strong",
+    "f4_magnitude": "present, too strong"
+   },
+   "mean": {
+    "state_drift": -6.4264828639957605e-06,
+    "state_switching": 0.0031110568011084782,
+    "history_drift": 0.05532001611962476,
+    "history_switching": 0.05423564546293831,
+    "p1_congruence": -7998.943546488335,
+    "p2_magnitude": 15814.73882490682
+   }
+  },
+  "sticky_glm": {
+   "seeds": {
+    "42": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 7.22115464678674e-07,
+      "strong_contrast_accuracy": 0.9866774633481077,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -3.467551723905472e-06,
+         "interval": [
+          -9.083822331614357e-05,
+          7.797042987426252e-05
+         ],
+         "animals_in_mouse_direction": 19,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.0073246297869137885,
+         "interval": [
+          0.005963884999110956,
+          0.008659429643355445
+         ],
+         "animals_in_mouse_direction": 42,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, mouse-sized",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.004192842553232207,
+         "interval": [
+          0.0031123130892422297,
+          0.005184797986930111
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.004480338505502713,
+         "interval": [
+          0.0024916613850071642,
+          0.006065823924550962
+         ],
+         "animals_in_mouse_direction": 38,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.48537221615682313,
+       "history": 0.47922862077308165,
+       "drift": 0.4834249308780377,
+       "drift_history": 0.47923208832480546,
+       "switching": 0.47638432949167053,
+       "switching_history": 0.47190399098616775
+      },
+      "gain_over_fixed": {
+       "history": 0.006143595383741566,
+       "drift": 0.0019472852787854535,
+       "switching": 0.008987886665152642
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         0.434550125630462,
+         0.4958458847789011,
+         0.5303827270653028
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9051833291986249,
+         0.9231680535786488,
+         0.9331076958152477
+        ],
+        "sd": [
+         0.06487286890494409,
+         0.14039365814323027,
+         0.20293112631847943
+        ]
+       }
+      }
+     }
+    },
+    "123": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 3.0682804148426367e-06,
+      "strong_contrast_accuracy": 0.9869843163995908,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -1.592236526503682e-05,
+         "interval": [
+          -8.667800103471895e-05,
+          4.8620395618244435e-05
+         ],
+         "animals_in_mouse_direction": 20,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.007386172555802272,
+         "interval": [
+          0.006020990479763742,
+          0.008708196761531012
+         ],
+         "animals_in_mouse_direction": 42,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, mouse-sized",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.003985795875986044,
+         "interval": [
+          0.0029429575083634633,
+          0.004940153135906968
+         ],
+         "animals_in_mouse_direction": 38,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.004016353052809779,
+         "interval": [
+          0.002150575757169388,
+          0.005771457410377055
+         ],
+         "animals_in_mouse_direction": 34,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.4840851936104767,
+       "history": 0.47799502244002806,
+       "drift": 0.4819967406812791,
+       "drift_history": 0.47801094480529305,
+       "switching": 0.4746252029370356,
+       "switching_history": 0.47060884988422574
+      },
+      "gain_over_fixed": {
+       "history": 0.006090171170448651,
+       "drift": 0.0020884529291975693,
+       "switching": 0.009459990673441143
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         0.43311935222743464,
+         0.5171652957272026,
+         0.5506894966320774
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9002529338035065,
+         0.920699233621999,
+         0.9299596142991319
+        ],
+        "sd": [
+         0.08020217109155377,
+         0.15318144605035613,
+         0.20562643741827696
+        ]
+       }
+      }
+     }
+    },
+    "456": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 1.2578092755574063e-06,
+      "strong_contrast_accuracy": 0.987419024889192,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": 4.32172200556066e-05,
+         "interval": [
+          -6.7081499907194135e-06,
+          0.00010025088790503557
+         ],
+         "animals_in_mouse_direction": 27,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.007616845007235832,
+         "interval": [
+          0.0062895470518653535,
+          0.00888311018677998
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, mouse-sized",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.004384950835354343,
+         "interval": [
+          0.003202778148984192,
+          0.005428079632045678
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.00493782985827605,
+         "interval": [
+          0.0030360866578003883,
+          0.006770691502907299
+         ],
+         "animals_in_mouse_direction": 37,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.48521878131437346,
+       "history": 0.4787403238179212,
+       "drift": 0.48308205743321997,
+       "drift_history": 0.4786971065978656,
+       "switching": 0.4760613086689614,
+       "switching_history": 0.4711234788106854
+      },
+      "gain_over_fixed": {
+       "history": 0.006478457496452348,
+       "drift": 0.0021367238811536107,
+       "switching": 0.00915747264541213
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         0.42157925021132514,
+         0.4975620639494665,
+         0.5503546360773304
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9008756590749731,
+         0.9227481969896351,
+         0.9461159803516321
+        ],
+        "sd": [
+         0.055659154061236005,
+         0.14274191926221264,
+         0.22221502754552822
+        ]
+       }
+      }
+     }
+    },
+    "789": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 5.725201796419719e-07,
+      "strong_contrast_accuracy": 0.9870269348789635,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -4.450840978450473e-06,
+         "interval": [
+          -9.206235762557823e-05,
+          6.329712629326269e-05
+         ],
+         "animals_in_mouse_direction": 23,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.006992084537006295,
+         "interval": [
+          0.005209388762024571,
+          0.008510184432114598
+         ],
+         "animals_in_mouse_direction": 41,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, mouse-sized",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.004179091805246422,
+         "interval": [
+          0.0030619327537375063,
+          0.005198596332409678
+         ],
+         "animals_in_mouse_direction": 40,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.0044655297205100095,
+         "interval": [
+          0.0028682641679461263,
+          0.005964147957703294
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.4844991976341868,
+       "history": 0.4781815778620296,
+       "drift": 0.4823651205082545,
+       "drift_history": 0.4781860287030081,
+       "switching": 0.47565502304553325,
+       "switching_history": 0.47118949332502325
+      },
+      "gain_over_fixed": {
+       "history": 0.006317619772157283,
+       "drift": 0.002134077125932411,
+       "switching": 0.008844174588653568
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         0.43704579380442554,
+         0.4854935617237681,
+         0.5723792960243355
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9007869352707382,
+         0.9176664740127869,
+         0.9309488657426499
+        ],
+        "sd": [
+         0.0986879581939421,
+         0.1510506670702299,
+         0.22327293542190746
+        ]
+       }
+      }
+     }
+    },
+    "1337": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 3.383204568214003e-06,
+      "strong_contrast_accuracy": 0.9869331742243437,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "present, too weak",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -1.5932854411007215e-05,
+         "interval": [
+          -8.705852237679158e-05,
+          5.7487033009335154e-05
+         ],
+         "animals_in_mouse_direction": 18,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": 0.008122721326207769,
+         "interval": [
+          0.006852450138491592,
+          0.009372322452562023
+         ],
+         "animals_in_mouse_direction": 43,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "present, mouse-sized",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": 0.0038551427006996157,
+         "interval": [
+          0.002600964548489049,
+          0.004900220360445903
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": 0.004778572784320808,
+         "interval": [
+          0.0032554975738451394,
+          0.006211269988145106
+         ],
+         "animals_in_mouse_direction": 39,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.48490409504409826,
+       "history": 0.47895444725705105,
+       "drift": 0.4828255228121617,
+       "drift_history": 0.4789703801114621,
+       "switching": 0.4756102987151642,
+       "switching_history": 0.4708317259308432
+      },
+      "gain_over_fixed": {
+       "history": 0.005949647787047142,
+       "drift": 0.0020785722319365185,
+       "switching": 0.009293796328934102
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "sd": [
+         0.44630293235307705,
+         0.4839056262442705,
+         0.5414364554027847
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9059566815981919,
+         0.9198380510059302,
+         0.9397996234315297
+        ],
+        "sd": [
+         0.07215220420052197,
+         0.1255213990927814,
+         0.22520420356494725
+        ]
+       }
+      }
+     }
+    }
+   },
+   "by_seed": {
+    "f1_state_beyond_history": [
+     "present, too weak",
+     "present, too weak",
+     "present, too weak",
+     "present, too weak",
+     "present, too weak"
+    ],
+    "f2_history_beyond_state": [
+     "present, mouse-sized",
+     "present, mouse-sized",
+     "present, mouse-sized",
+     "present, mouse-sized",
+     "present, mouse-sized"
+    ],
+    "f3_congruence": [
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary"
+    ],
+    "f4_magnitude": [
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary"
+    ]
+   },
+   "reading": {
+    "f1_state_beyond_history": "present, too weak",
+    "f2_history_beyond_state": "present, mouse-sized",
+    "f3_congruence": "not applicable: response times do not vary",
+    "f4_magnitude": "not applicable: response times do not vary"
+   },
+   "mean": {
+    "state_drift": 6.88721535441324e-07,
+    "state_switching": 0.007488490642633192,
+    "history_drift": 0.0041195647541037266,
+    "history_switching": 0.004535724784283872
+   }
+  },
+  "bayes_observer": {
+   "seeds": {
+    "42": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 5.869977572869631e-06,
+      "strong_contrast_accuracy": 0.9905727923627685,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "absent",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -3.3158515700572223e-06,
+         "interval": [
+          -7.29137678136332e-05,
+          0.00011999730168999063
+         ],
+         "animals_in_mouse_direction": 14,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": -0.0010352516053255603,
+         "interval": [
+          -0.0014770262794583816,
+          -0.0007076008679166902
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "absent",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": -0.0015755813464956026,
+         "interval": [
+          -0.002331107028872273,
+          -0.000992053851533437
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": -0.0023907816196129276,
+         "interval": [
+          -0.0035321611105895265,
+          -0.0015411254410900342
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.4689134882853146,
+       "history": 0.47052237013591214,
+       "drift": 0.4689501046409866,
+       "drift_history": 0.47052568598748223,
+       "switching": 0.46916684012162474,
+       "switching_history": 0.4715576217412376
+      },
+      "gain_over_fixed": {
+       "history": -0.00160888185059744,
+       "drift": -3.661635567189469e-05,
+       "switching": -0.0002533518363100727
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9124709138675304,
+         0.9295428472370642,
+         0.9430448201683779
+        ],
+        "sd": [
+         0.04843593518413532,
+         0.09612073376480589,
+         0.12306473766946145
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9103169376684194,
+         0.9274753011953618,
+         0.9368946973891842
+        ],
+        "sd": [
+         0.059687504379997834,
+         0.09254098127744617,
+         0.14510781119703567
+        ]
+       }
+      }
+     }
+    },
+    "123": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 5.4132111015632105e-06,
+      "strong_contrast_accuracy": 0.9909052165018752,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "absent",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -1.1869625875167207e-05,
+         "interval": [
+          -2.821582917920405e-05,
+          3.2608529062571304e-06
+         ],
+         "animals_in_mouse_direction": 12,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": -0.0007149181443528357,
+         "interval": [
+          -0.0009471218493081239,
+          -0.0005238236614392682
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "absent",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": -0.0011506059694258931,
+         "interval": [
+          -0.0016841657752028054,
+          -0.0007422537891852523
+         ],
+         "animals_in_mouse_direction": 3,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": -0.0016322570015407558,
+         "interval": [
+          -0.002234258943673142,
+          -0.0011445895668284291
+         ],
+         "animals_in_mouse_direction": 1,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.4680695639034185,
+       "history": 0.46922502388584214,
+       "drift": 0.4680862875422914,
+       "drift_history": 0.46923689351171727,
+       "switching": 0.46830768502865416,
+       "switching_history": 0.4699399420301948
+      },
+      "gain_over_fixed": {
+       "history": -0.001155459982423593,
+       "drift": -1.6723638872866894e-05,
+       "switching": -0.00023812112523567265
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9011124948260187,
+         0.9317106078809492
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.03672976949054604
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9232826908619183
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.058490136153724545
+        ]
+       }
+      }
+     }
+    },
+    "456": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 3.953752085463367e-06,
+      "strong_contrast_accuracy": 0.990964882372997,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "absent",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -5.820541034067726e-06,
+         "interval": [
+          -2.714675013797016e-05,
+          1.6122134605729784e-05
+         ],
+         "animals_in_mouse_direction": 15,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": -0.0008726798799218952,
+         "interval": [
+          -0.001146907314141715,
+          -0.000647014047662714
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "absent",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": -0.0013815614673609719,
+         "interval": [
+          -0.002004369855524064,
+          -0.0009090379291419871
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": -0.001998138936988392,
+         "interval": [
+          -0.002783733472796114,
+          -0.0013867200692525882
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.4698281875092121,
+       "history": 0.4712103646327489,
+       "drift": 0.469834623706422,
+       "drift_history": 0.47121618517378294,
+       "switching": 0.47008490557568244,
+       "switching_history": 0.4720830445126707
+      },
+      "gain_over_fixed": {
+       "history": -0.001382177123536744,
+       "drift": -6.436197209840035e-06,
+       "switching": -0.00025671806647024735
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9090135496118825
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.043624504266916234
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9,
+         0.9,
+         0.9075316383554398
+        ],
+        "sd": [
+         0.001,
+         0.001,
+         0.06820428344974694
+        ]
+       }
+      }
+     }
+    },
+    "789": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 2.5042081166596365e-06,
+      "strong_contrast_accuracy": 0.9903256051824071,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "absent",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -3.670310336819612e-05,
+         "interval": [
+          -0.00012069263145350982,
+          2.4562689792857426e-05
+         ],
+         "animals_in_mouse_direction": 17,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": -0.0010659748165525122,
+         "interval": [
+          -0.0014244300994319216,
+          -0.0007740862039766855
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "absent",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": -0.0015881011436551247,
+         "interval": [
+          -0.0026179690990961765,
+          -0.000916768960721736
+         ],
+         "animals_in_mouse_direction": 1,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": -0.0023491051183166444,
+         "interval": [
+          -0.0036122732780183454,
+          -0.00156891479460012
+         ],
+         "animals_in_mouse_direction": 1,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.46962903643363624,
+       "history": 0.47117374853468524,
+       "drift": 0.4696223504943983,
+       "drift_history": 0.47121045163805353,
+       "switching": 0.46989061823292105,
+       "switching_history": 0.47223972335123793
+      },
+      "gain_over_fixed": {
+       "history": -0.0015447121010490927,
+       "drift": 6.685939237835899e-06,
+       "switching": -0.0002615817992849603
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9,
+         0.9278306344652808,
+         0.9382628233702935
+        ],
+        "sd": [
+         0.054132230958281305,
+         0.08506489115208152,
+         0.1439788885537685
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9,
+         0.9019654036413871,
+         0.9325660764224568
+        ],
+        "sd": [
+         0.001,
+         0.043550551757714,
+         0.10288284057192507
+        ]
+       }
+      }
+     }
+    },
+    "1337": {
+     "conditions": {
+      "nonconverged_fraction": 0.0,
+      "numerical_resolution": 1.2933039628348908e-05,
+      "strong_contrast_accuracy": 0.9904108421411524,
+      "met": true
+     },
+     "fingerprints": {
+      "f1_state_beyond_history": {
+       "reading": "absent",
+       "quantities": {
+        "state_drift": {
+         "animals": 43,
+         "mean": -4.5287939506993967e-05,
+         "interval": [
+          -0.00011923408368241907,
+          3.039416385044952e-05
+         ],
+         "animals_in_mouse_direction": 16,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.017876930232558142,
+          "low": 0.0060176000000000006,
+          "high": 0.0349656
+         }
+        },
+        "state_switching": {
+         "animals": 43,
+         "mean": -0.0008334499661357066,
+         "interval": [
+          -0.0010523923127643724,
+          -0.0006380408364207871
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.012318883720930231,
+          "low": 0.0007715999999999834,
+          "high": 0.026195200000000016
+         }
+        }
+       }
+      },
+      "f2_history_beyond_state": {
+       "reading": "absent",
+       "quantities": {
+        "history_drift": {
+         "animals": 43,
+         "mean": -0.0013995519168960116,
+         "interval": [
+          -0.001999938797376439,
+          -0.000881265291202543
+         ],
+         "animals_in_mouse_direction": 1,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.009634720930232559,
+          "low": 0.002494799999999997,
+          "high": 0.018875800000000033
+         }
+        },
+        "history_switching": {
+         "animals": 43,
+         "mean": -0.001967051486990395,
+         "interval": [
+          -0.002679712549294779,
+          -0.001371758932571443
+         ],
+         "animals_in_mouse_direction": 0,
+         "mouse": {
+          "animals": 43,
+          "mean": 0.01123988372093023,
+          "low": 0.001501399999999975,
+          "high": 0.020437000000000007
+         }
+        }
+       }
+      },
+      "f3_congruence": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      },
+      "f4_magnitude": {
+       "reading": "not applicable: response times do not vary",
+       "quantities": {}
+      }
+     },
+     "described": {
+      "mean_nll": {
+       "fixed": 0.4726377933767394,
+       "history": 0.47403855371853554,
+       "drift": 0.4726842897411465,
+       "drift_history": 0.4740838416580424,
+       "switching": 0.47290495219768086,
+       "switching_history": 0.4748720036846712
+      },
+      "gain_over_fixed": {
+       "history": -0.0014007603417961595,
+       "drift": -4.649636440714194e-05,
+       "switching": -0.00026715882094147103
+      },
+      "fitted_drift": {
+       "drift": {
+        "rho": [
+         0.9000053147428726,
+         0.9281865995385523,
+         0.9454504382349593
+        ],
+        "sd": [
+         0.023152833080378174,
+         0.06387782474581384,
+         0.11386764780986691
+        ]
+       },
+       "drift_history": {
+        "rho": [
+         0.9004353851284568,
+         0.9236491554277775,
+         0.9448031017595957
+        ],
+        "sd": [
+         0.001,
+         0.0670600399801641,
+         0.09461103503634108
+        ]
+       }
+      }
+     }
+    }
+   },
+   "by_seed": {
+    "f1_state_beyond_history": [
+     "absent",
+     "absent",
+     "absent",
+     "absent",
+     "absent"
+    ],
+    "f2_history_beyond_state": [
+     "absent",
+     "absent",
+     "absent",
+     "absent",
+     "absent"
+    ],
+    "f3_congruence": [
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary"
+    ],
+    "f4_magnitude": [
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary",
+     "not applicable: response times do not vary"
+    ]
+   },
+   "reading": {
+    "f1_state_beyond_history": "absent",
+    "f2_history_beyond_state": "absent",
+    "f3_congruence": "not applicable: response times do not vary",
+    "f4_magnitude": "not applicable: response times do not vary"
+   },
+   "mean": {
+    "state_drift": -2.059941227089645e-05,
+    "state_switching": -0.000904454882457702,
+    "history_drift": -0.001419080368766721,
+    "history_switching": -0.002067466832689823
+   }
+  }
+ },
+ "table": {
+  "flagship": {
+   "f1_state_beyond_history": "present, too weak",
+   "f2_history_beyond_state": "present, too strong",
+   "f3_congruence": "present, too strong",
+   "f4_magnitude": "present, too strong"
+  },
+  "sticky_glm": {
+   "f1_state_beyond_history": "present, too weak",
+   "f2_history_beyond_state": "present, mouse-sized",
+   "f3_congruence": "not applicable: response times do not vary",
+   "f4_magnitude": "not applicable: response times do not vary"
+  },
+  "bayes_observer": {
+   "f1_state_beyond_history": "absent",
+   "f2_history_beyond_state": "absent",
+   "f3_congruence": "not applicable: response times do not vary",
+   "f4_magnitude": "not applicable: response times do not vary"
+  }
+ },
+ "plan_sha256": "ede747dbbaf01db162b27f5b4565dbb8a529a6d25f3d56f514e11001f6821ab2"
+}

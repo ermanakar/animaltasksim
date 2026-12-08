@@ -1256,3 +1256,34 @@ again small (−0.018). The result concerns prediction on the same public
 dataset and labs; it does not show a named internal state, and the project has
 no untouched animals left for this question.
 [Report](docs/CONFIRMATION.md).
+
+### Milestone 6: no existing agent reproduces the slow state (December 8, 2026)
+
+Exploratory, internally frozen (protocol, code, agent files and schedules
+hashed December 4). The flagship hybrid agent, the sticky GLM and the Bayesian
+observer, five seeds each and as saved, played the schedules of the 43
+confirmation mice (833 sessions, 580,948 trials per seed) and went through
+the confirmation analysis unchanged. The method check passed and all 15 seeds
+met the run conditions. Readings at 99% over 43 agent-animals; the five seeds
+of each agent agree on every reading.
+
+- **State beyond history, drift: zero in all 15 seeds** (mice 0.0179).
+- **State beyond history, switching:** flagship 0.0021 to 0.0047, sticky GLM
+  0.0070 to 0.0081, Bayesian observer negative (mice 0.0123). F1 therefore
+  reads "present, too weak" for the first two. The cause is not established;
+  the history-only synthetic player read absent.
+- **History beyond state:** flagship 0.048 to 0.066, "too strong" (mice
+  0.0096); sticky GLM 0.0039 to 0.0049, mouse-sized; Bayesian observer
+  absent.
+- **Response time:** not applicable for the sticky GLM and the Bayesian
+  observer. The flagship reads "present, too strong" under the frozen rule
+  with values in the thousands; these are not interpretable. The rule skipped
+  response-time readings only when neither state form was present, but the
+  state estimate comes from the drift form, which found nothing. Recorded as
+  a protocol gap; no rule was changed and nothing was rerun.
+
+Against the expectations written beforehand: right for the Bayesian observer
+and the sticky GLM; for the flagship, history present was right and the weak
+switching reading was not expected. Three agents as saved; nothing here says
+what a retrained agent could do, and no architecture has been changed.
+[Report](docs/AGENT_STATE_FINGERPRINTS.md).

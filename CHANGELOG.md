@@ -10,6 +10,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## December 8 — agent fingerprints result
+
+- Added `docs/AGENT_STATE_FINGERPRINTS.md` and the snapshots
+  `docs/results/agent_fingerprints_v1*.{json,csv}`. The frozen protocol was
+  run once; no code or contract changed.
+
 ## December 4 — agent fingerprints protocol frozen
 
 - The `plan` stage recorded the hashes of
