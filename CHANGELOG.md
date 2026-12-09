@@ -10,6 +10,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## December 9 — state decomposition protocol frozen
+
+- The `plan` stage recorded the hashes of
+  `docs/STATE_DECOMPOSITION_PROTOCOL.md`, the code at commit a8476df, the
+  saved agent files, the 43 schedules, the milestone 6 result and the 15
+  reused milestone 6 rollout sets
+  (`docs/results/state_decomposition_freeze_2026-12-09.json`). The protocol is
+  no longer edited. No method check had been run on the confirmation
+  schedules, and no agent had been run or fitted for this study.
+
 ## December 9 — state decomposition protocol (draft)
 
 - Added `docs/STATE_DECOMPOSITION_PROTOCOL.md` for the first study of plan

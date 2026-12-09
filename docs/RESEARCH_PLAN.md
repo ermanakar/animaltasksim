@@ -155,14 +155,18 @@ that fails its gate stops the sequence; the failure is the result.
    against switching; a joint account of choice and response time; state
    carried across sessions. No untouched animals remain, so any new analysis
    of mice is exploratory until new data exist.
-   **First study drafted and built December 9; not frozen, no agent fitted.**
+   **First study frozen December 9 (code at commit a8476df); no method check
+   on the confirmation schedules and no agent run or fitted yet.** Hashes of
+   the protocol, code, agent files, schedules and reused milestone 6 rollouts
+   are in [`results/state_decomposition_freeze_2026-12-09.json`](results/state_decomposition_freeze_2026-12-09.json).
    Milestone 6 left a weak switching gain in two agents unexplained. The
-   draft splits that gain into a part that needs no persistence, a part that
+   study splits that gain into a part that needs no persistence, a part that
    does, and a slow side bias, and tests each agent with one part switched
    off at a time. Agents and synthetic players only; no mouse data. Dry runs
-   on synthetic players already show that a mismatch of form alone, with
-   nothing slow, produces a switching gain of the size seen in the agents.
-   [Draft protocol](STATE_DECOMPOSITION_PROTOCOL.md).
+   on synthetic players, made before the freeze, already show that a mismatch
+   of form alone, with nothing slow, produces a switching gain of the size
+   seen in the agents.
+   [Protocol](STATE_DECOMPOSITION_PROTOCOL.md).
 
 ## Decision rules
 
