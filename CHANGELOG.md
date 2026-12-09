@@ -10,6 +10,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## December 9 — state decomposition protocol (draft)
+
+- Added `docs/STATE_DECOMPOSITION_PROTOCOL.md` for the first study of plan
+  item 7 (draft until hashed by the `plan` stage),
+  `scripts/state_decomposition.py` and `eval/state_decomposition.py`. The
+  existing within-animal models are unchanged; two models are added beside
+  them. No agent has been fitted with them.
+
 ## December 8 — agent fingerprints result
 
 - Added `docs/AGENT_STATE_FINGERPRINTS.md` and the snapshots

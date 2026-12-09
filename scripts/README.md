@@ -17,6 +17,7 @@ development reference; see the [research plan](../docs/RESEARCH_PLAN.md).
 | Within-animal comparison on real choices | `compare_within_animal.py` (same stages) |
 | What the latent state predicts about response time and omissions | `predict_from_state.py` (stages `plan`, `check`, `run`, `summarize`) |
 | State-level fingerprints in existing agents | `agent_state_fingerprints.py` (stages `plan`, `check`, `rollout`, `run`, `summarize`; agents replay the confirmation animals' schedules) |
+| What the switching gain in agents is made of | `state_decomposition.py` (stages `plan`, `check`, `rollout`, `run`, `summarize`; two added models, synthetic players, agents with one part switched off) |
 | Confirmation on animals never downloaded | `confirm_within_animal.py` (stages `cohort`, `plan`, `download`, `convert`, `check`, `run`, `summarize`; `download` needs ONE-api) |
 | Figures for the two reports above | `render_state_direction_figures.py` (reads tracked snapshots only) |
 
@@ -29,6 +30,7 @@ Reports: [protocol](../docs/DEEP_REFERENCE_PROTOCOL.md) ·
 [confirmation result](../docs/CONFIRMATION.md) ·
 [agent fingerprints protocol](../docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md) ·
 [agent fingerprints result](../docs/AGENT_STATE_FINGERPRINTS.md) ·
+[state decomposition protocol](../docs/STATE_DECOMPOSITION_PROTOCOL.md) ·
 [first look](../docs/DEEP_EXPLORATION.md) ·
 [sensitivity](../docs/VARIANT_SENSITIVITY.md) ·
 [outcome split](../docs/OUTCOME_SPLIT.md).
