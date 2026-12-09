@@ -1,0 +1,164 @@
+{
+ "frozen": "2026-12-09",
+ "code_commit": "a8476df",
+ "plan_sha256": "b9c9d5f499fde23075ab7d97c1ce6eab8094c2becda543e04295ae8a03b77b40",
+ "note": "Frozen before the method check on the confirmation schedules, before any lesioned agent was run on them, and before any agent was fitted with the two added models. Three dry runs on synthetic players, on development schedules, came before the freeze and are recorded in the protocol.",
+ "plan": {
+  "status": "exploratory, internally frozen: agents and synthetic players only; no mouse data",
+  "protocol": "docs/STATE_DECOMPOSITION_PROTOCOL.md",
+  "protocol_sha256": "4382d8a12816ddd0abe0cf00afcbd2c29bda46f9c653f7fe34f294d386ba0ef7",
+  "units": {
+   "sticky_glm": [
+    "sticky_glm",
+    null
+   ],
+   "sticky_glm_trained_start": [
+    "sticky_glm",
+    "trained_start"
+   ],
+   "sticky_glm_frozen": [
+    "sticky_glm",
+    "frozen"
+   ],
+   "flagship": [
+    "flagship",
+    null
+   ],
+   "flagship_no_history": [
+    "flagship",
+    "no_history"
+   ],
+   "flagship_no_guesses": [
+    "flagship",
+    "no_guesses"
+   ],
+   "flagship_no_carried_state": [
+    "flagship",
+    "no_carried_state"
+   ],
+   "bayes_observer": [
+    "bayes_observer",
+    null
+   ]
+  },
+  "seeds": [
+   42,
+   123,
+   456,
+   789,
+   1337
+  ],
+  "negative_references": [
+   "bayes_observer",
+   "sticky_glm_frozen"
+  ],
+  "models": [
+   "history",
+   "drift_history",
+   "switching_history",
+   "mixture_history",
+   "bias_switching_history"
+  ],
+  "quantities": {
+   "total": [
+    "history",
+    "switching_history"
+   ],
+   "mixture": [
+    "history",
+    "mixture_history"
+   ],
+   "persistence": [
+    "mixture_history",
+    "switching_history"
+   ],
+   "side_bias": [
+    "history",
+    "bias_switching_history"
+   ],
+   "beyond_side_bias": [
+    "bias_switching_history",
+    "switching_history"
+   ],
+   "drift": [
+    "history",
+    "drift_history"
+   ]
+  },
+  "read": [
+   "total",
+   "persistence",
+   "side_bias",
+   "beyond_side_bias"
+  ],
+  "players": {
+   "history_only": "no gain",
+   "drift_and_history": "slow side bias",
+   "sensitivity_states": "slow state, more than a side bias",
+   "form_only": "form only"
+  },
+  "level": 0.99,
+  "delta": 0.001,
+  "seeds_needed": 4,
+  "minimum_accuracy": 0.8,
+  "reuse_tolerance": 1e-09,
+  "min_trials": 150,
+  "maxiter": 5000,
+  "resamples": 10000,
+  "seed": 20261209,
+  "schedules": {
+   "source_manifest_sha256": "e115b6c4091876b01d18801e6c56de1db34b28c36a34356f74535d232dd94a91",
+   "sha256": "5b1064575be3e3cfbd5270b0f10883d0c027a0eff6c415466f8055f50343da26",
+   "animals": 43,
+   "sessions": 833,
+   "trials": 580948
+  },
+  "agent_files_sha256": {
+   "runs/20260215_ibl_stickyq_v2/config.json": "965657bb6e3b89c89121b775de12a4c0b52919cc258c56bfdfb94d4ce9b37362",
+   "runs/contrast_fix_5seed/seed42/model.pt": "a606b6afdf0fcc54168c05360b6031f68840f108845592522a76140860908818",
+   "runs/contrast_fix_5seed/seed42/config.json": "10edb476cd8e8cbe8b98b9f02f6fcc885a53a1b2560ccfa7da6fbadd3279d57c",
+   "runs/contrast_fix_5seed/seed123/model.pt": "ae4f702bdc9b226a2910af4f3b293bd3c0ad49a6ed3b49d72a6e9866504d92fd",
+   "runs/contrast_fix_5seed/seed123/config.json": "8d340faaf375e6e83dbeacb64e0abd344dc4d4a38793a2bec87be7a36ba4a4a1",
+   "runs/contrast_fix_5seed/seed456/model.pt": "b04fa8884e315a83ef21a81ebd548acde18551f0407e998e8a1cbfee09d33dfd",
+   "runs/contrast_fix_5seed/seed456/config.json": "dcec34669181acf27892526d5e1366d03f106745108605bfc000423f961ce2a0",
+   "runs/contrast_fix_5seed/seed789/model.pt": "e274fb00a1642396a8ce53cc8fe9943e8e7e86baf586122b8e28f45dfe197a42",
+   "runs/contrast_fix_5seed/seed789/config.json": "be54a47d7843f20051fee421fc4201a317e5ffbc7567c15943e735c9a6960ba6",
+   "runs/contrast_fix_5seed/seed1337/model.pt": "be46a7f4cc66d93280a2f13d0e97d77efa00ab245e0ec9b27a1c2db05517dd13",
+   "runs/contrast_fix_5seed/seed1337/config.json": "c042d7e956e008d31e9802e103fb0e2eb66bb57aae9a74a22f9ebb807d384d5e"
+  },
+  "earlier_result_sha256": {
+   "docs/results/agent_fingerprints_v1.json": "e8080663ec99ed178f3577ea50a856b9e6a0803b8dc74ba6edbef292b73d9950"
+  },
+  "code_sha256": {
+   "scripts/state_decomposition.py": "718dca357689b17c4a79ec2ec681e120238251dec8838d5637ed357aa3e49b29",
+   "eval/state_decomposition.py": "23b998ac7ba523d6f4b0119e296335c99abf25accadae2400dced17b44bed02a",
+   "scripts/agent_state_fingerprints.py": "5a53d73d20b2ce7baa8003adbac8800d1ef5cc312a1069f6282811aec6416eaa",
+   "eval/agent_fingerprints.py": "505fb210d5ba726f601fe178d5a118e6c2306f1d206df09bc225592e320de6a1",
+   "eval/within_animal.py": "b287f4e6774301f4a8e384a74486f190a8d190a8f5bc5f824a90f7bde89e92cd",
+   "eval/within_animal_recovery.py": "42388cb21041bfeb2ccb6fa5f273d4675aeb5a563fa4c8fb7424461b2f757dc2",
+   "envs/ibl_2afc.py": "cb284af2a637dd472cc0ecfedd21d9e0c97cf8767fa7007d40ae3a9b956c6376",
+   "agents/hybrid_trainer.py": "3fa0bf9121f0ed8bc3ee4e76b405cd0315441a4b46d36c6c487b7d4ae0806f0b",
+   "agents/hybrid_model.py": "9c9e9bfa9b91899751891325b4ec2a2165320b701f6803f6592ce4f2a5f946fa",
+   "agents/hybrid_config.py": "aac6293f6c4c5f32dd6e56e0a94d7211f9258308acb203ae411ea01a44f52cc9",
+   "agents/sticky_q.py": "c8f78baaabb1a36aa3e2ccc5922a639b68ed3ef27b6f72cb37310b75a4b47143",
+   "agents/bayes_observer.py": "99eac9ec4e751403e08fa665b2d85122e806c70a7606da3befd44b9592af436a"
+  },
+  "reused_rollouts_sha256": {
+   "sticky_glm_seed42": "7f29e11ec77438458e1e23e9d1e7549a889f5eea2a8c1e3d75fcea3345ace13f",
+   "sticky_glm_seed123": "0dd49406fc942057064d0c56721d8972e238dc608f74d0655bbc6c89f69c37bf",
+   "sticky_glm_seed456": "5340f4fa0c6d7963a9934062df608549a07fc64a086e9976cd8d1a4f7b20458d",
+   "sticky_glm_seed789": "1513fbf3af92f028974bd9e7503e7f6d5d59c255d352e4921d3ef52f2e7acb8d",
+   "sticky_glm_seed1337": "fc4c481f015387d9c048f4b8b22200ecc57d37beb0d1bb9445d78b772a9dac3e",
+   "flagship_seed42": "1ff848851c4ee07fd5a0ffbbf3eb20bec5e63d020c205b32324c24ca0371a658",
+   "flagship_seed123": "44ade6a1dd4b4ee6f59b6c45661851e00b5e7374713bd74416a60b27a404de96",
+   "flagship_seed456": "f89a4a4b74add8ae35b847d7d9ccec8c3c88e6eec6d7d86a2475954fd527b816",
+   "flagship_seed789": "51d4a95ba313271a6af05e92ef14530fbf95366e2c4219d326ca74755884c83d",
+   "flagship_seed1337": "8bd6c3513b0b2b6e667d0947e4e0aecb646b0428cd6a28ac70a5c0b63647466a",
+   "bayes_observer_seed42": "503f5adc637034a6ac3c54de35c6bc50158de623603124734d7f50aeeb480aa5",
+   "bayes_observer_seed123": "78e3ece45d3240084178df4ec9a02a5be5ec720262856b19576c64b4f9ac4911",
+   "bayes_observer_seed456": "f1f46e6b5f5603596a01965b501d0f175f637d3bc6f4c6bbddb0f8088a359068",
+   "bayes_observer_seed789": "996a3614b68f2a26c0a4e3d977bc3b50b662c8b176e9e4b94995028388281f1e",
+   "bayes_observer_seed1337": "0817662d52c31e4e3b83ea336243adfef7774dc4debd1b8854fe9bda7eeae4c1"
+  }
+ }
+}
