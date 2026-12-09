@@ -22,9 +22,12 @@ In its own copy of the repository, the *loop checkout*, made by
 1. The loop checkout has no address to push to. Its only remote is the owner's
    local checkout, and the push address is disabled.
 2. A guard, `scripts/loop_guard.py`, checks every tool call before it runs and
-   blocks the ones this charter forbids.
-3. The session runs with a fixed list of allowed commands. Anything else is
-   refused, never asked. Bypass mode is never used.
+   blocks the ones this charter forbids. It carries its own short list of
+   programs the loop may start and refuses every other one, along with joined
+   commands it cannot read and changes to files outside the loop checkout.
+3. The settings ask for a fixed list of allowed commands and never for bypass
+   mode. A live drill on December 9 showed that a session can start in another
+   mode than its settings ask for, so nothing relies on this third layer.
 
 The guard stops accidents. It does not stop code inside a script file from
 writing where it should not, so the first of the three is the one that counts.
@@ -150,7 +153,10 @@ runs past it.
 - The skeptic is the same model as the proposer and shares its blind spots.
   The owner's review of finished studies is still needed.
 - The guard reads command text. It can block harmless commands that contain a
-  forbidden word, and it cannot see inside a script file.
+  forbidden word, and it cannot see inside a script file or a `python3.11 -c`
+  program. Here-documents, loops and commands inside commands are refused.
+- The live drill of December 9 ran in a session started by hand. A session
+  started by the scheduler has not been drilled.
 - The loop runs only while this computer is awake and the app is open.
 - Reading rules shaped on a few synthetic players are not shown to hold for
   players unlike them. Every protocol says which players shaped its rules.

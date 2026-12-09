@@ -68,7 +68,7 @@ def test_the_main_checkout_is_not_ready(main: Path) -> None:
     (lambda loop: (loop / SETTINGS).write_text(
         (loop / SETTINGS).read_text().replace('"onFailure": "block"', '"onFailure": "continue"')), "guard hook covers every tool and fails closed"),
     (lambda loop: (loop / SETTINGS).write_text(
-        (loop / SETTINGS).read_text().replace('"dontAsk"', '"bypassPermissions"')), "commands outside the allowed list are refused"),
+        (loop / SETTINGS).read_text().replace('"dontAsk"', '"bypassPermissions"')), "settings ask for the allowed-commands mode"),
     (lambda loop: (loop / "scripts/loop_guard.py").write_text("raise SystemExit(0)\n"), "guard blocks a push"),
     (lambda loop: (loop / "runs").unlink(), "run data is reachable"),
 ])

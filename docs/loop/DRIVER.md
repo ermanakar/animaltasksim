@@ -61,6 +61,9 @@ interrupted again, stop the study.
 
 Rules for every step:
 
+- Shell commands are plain: one of the programs the guard lists, joined at most with `&&`, `;` or `|`. No
+  here-documents, no loops, no `cd`, no `$(...)`. For anything longer, write a script under `runs/loop_<item>/` and
+  run it with `python3.11`.
 - **Stages** are started with
   `python3.11 -m scripts.loop_stage start <item> <label> scripts.<module> --stage <name> ...`.
   It returns at once. The outcome is read at a later wake-up from the stage's

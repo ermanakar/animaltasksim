@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import shlex
 import subprocess
 import sys
 from pathlib import Path
@@ -47,12 +48,21 @@ NEVER = (
     (rf"\bgit\b{REST}\bbranch\b{REST}\s(-[a-zA-Z]*[fDMdm]\b|--force|--delete|--move)", "branches are not moved or deleted by the loop"),
 )
 COMMITS = rf"\bgit\b{REST}\b(commit|merge|cherry-pick|revert|am)\b"
-MUTATES = (rf"{SEP}(rm|rmdir|mv|cp|ln|tee|truncate|dd|chmod|chown|touch|install|unlink|shred)(\s|$)"
+MUTATES = (rf"{SEP}(rm|rmdir|mkdir|mv|cp|ln|tee|truncate|dd|chmod|chown|touch|install|unlink|shred)(\s|$)"
            rf"|\bsed\b{REST}\s-[a-zA-Z]*i|\bperl\b{REST}\s-[a-zA-Z]*i"
            rf"|\bgit\s+(rm|mv|checkout|restore|stash|apply)\b")
 INLINE = rf"{SEP}(python[0-9.]*|perl|ruby|node|sh|bash|zsh)\s+(-[a-zA-Z]*[ce]\b|-\s*<<|<<)|{SEP}eval\s"
 REDIRECT = r"(?<![<>\d])\d?>{1,2}\s*[\"']?([^\s\"';&|)]+)"
 RUNS = r"(?<![\w./-])runs/[\w./\-]*"
+
+# The only programs the loop starts, and the only git subcommands. Everything else is refused here,
+# because a session does not always start in the permission mode its settings file asks for.
+PROGRAMS = {"python3.11", "git", "ls", "cat", "head", "tail", "wc", "mkdir", "date", "echo", "pwd", "true", "test",
+            "grep", "sort", "uniq", "diff", "cut", "tr", "cp", "mv", "rm", "touch", "shasum", "sleep", "pgrep"}
+WRAPPERS = {"env", "caffeinate", "time", "nice"}
+GIT = {"status", "add", "commit", "checkout", "switch", "branch", "log", "diff", "show", "rev-parse", "fetch", "merge",
+       "ls-files", "check-ignore", "blame", "describe", "cat-file", "symbolic-ref", "rm", "mv"}
+REDIRECTS = {">", ">>", "<", ">&", "&>", "&>>", "<&", ">|", "<>"}
 
 
 def frozen_files(root: Path) -> set[str]:
@@ -102,6 +112,61 @@ def write_reason(rel: str | None, root: Path) -> str | None:
     return None
 
 
+def _plain(command: str) -> str:
+    """The command with unquoted line ends turned into `;`; raises on anything that hides a command."""
+    out, quote, skip = [], "", False
+    for index, char in enumerate(command):
+        if skip:
+            skip = False
+        elif char == "\\" and quote != "'":
+            skip = True
+        elif quote:
+            quote = "" if char == quote else quote
+        elif char in "'\"":
+            quote = char
+        if quote != "'" and not skip and (char == "`" or command[index:index + 2] in ("$(", "<(", ">(")):
+            raise ValueError("a command inside another command cannot be checked")
+        out.append(" ; " if char == "\n" and not quote and not skip else char)
+    return "".join(out)
+
+
+def _tokens(command: str) -> list[str]:
+    lexer = shlex.shlex(_plain(command), posix=True, punctuation_chars=True)
+    lexer.whitespace_split = True
+    return list(lexer)
+
+
+def program_reason(command: str) -> str | None:
+    """Why some program in this shell command is not one the loop starts, or None."""
+    try:
+        tokens = _tokens(command)
+    except ValueError as error:
+        return f"the command cannot be read safely ({error})"
+    if any("<<" in token for token in tokens if not token.strip("();<>|&")):
+        return "here-documents are not checked; use python3.11 -c or run a script file"
+    part: list[str] = []
+    for token in [*tokens, ";"]:
+        if token.strip("();<>|&") or token in REDIRECTS:  # a word or a redirect; anything else starts a new command
+            part.append(token)
+            continue
+        words = [w for w in part if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*=.*", w)]
+        while words and (Path(words[0]).name in WRAPPERS or (words[0].startswith("-") and len(words) < len(part))):
+            words = words[1:]
+        part = []
+        if not words or re.fullmatch(r"\d*[<>]+&?\d*", words[0]):
+            continue
+        name = Path(words[0]).name
+        if name not in PROGRAMS:
+            return f"{name} is not a program the loop starts"
+        if name == "git":
+            rest = words[2:] if words[1:2] == ["--no-pager"] else words[1:]
+            if not rest or rest[0] not in GIT:
+                return f"git {rest[0] if rest else ''} is not a git command the loop runs".replace("  ", " ")
+            if rest[0] == "fetch" and rest[1:2] != ["origin"]:
+                return "the loop fetches only from origin, the owner's local checkout"
+    return None
+
+
 def _branch(root: Path) -> str:
     done = subprocess.run(["git", "-C", str(root), "rev-parse", "--abbrev-ref", "HEAD"], capture_output=True, text=True, timeout=5)
     return done.stdout.strip()
@@ -112,6 +177,9 @@ def bash_reason(command: str, cwd: str, root: Path) -> str | None:
     for pattern, reason in NEVER:
         if re.search(pattern, command):
             return reason
+    unlisted = program_reason(command)
+    if unlisted:
+        return unlisted
     if re.search(COMMITS, command) and not _branch(root).startswith(BRANCH_PREFIX):
         return f"the loop commits only on branches named {BRANCH_PREFIX}*; switch branch in a separate command first"
     for target in re.findall(REDIRECT, command):
@@ -122,6 +190,9 @@ def bash_reason(command: str, cwd: str, root: Path) -> str | None:
     if locked and (re.search(MUTATES, command) or re.search(INLINE, command)):
         return f"{locked[0]} is locked: read it with the Read tool only"
     if re.search(MUTATES, command):
+        for word in _tokens(command):
+            if (word.startswith(("/", "~")) or ".." in word.split("/")) and not word.startswith("/dev/") and relative(word, cwd, root) is None:
+                return f"{word} is outside the loop's checkout; the loop changes files only inside it"
         closed = [p for p in CLOSED if re.search(rf"(?<![\w./-]){re.escape(p)}", command)]
         if closed:
             return f"{closed[0]} is mouse data or model source: it waits for the owner"

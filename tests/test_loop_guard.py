@@ -54,7 +54,10 @@ def test_bash_commands_that_are_never_run(command: str, root: Path) -> None:
     "git checkout -b loop/next", "git switch loop/demo", "git diff main...HEAD --stat", "git log --oneline -5",
     "python3.11 -m ruff check .", "MPLBACKEND=Agg python3.11 -m pytest -q", "cat docs/loop/QUEUE.md", "cat docs/loop/CHARTER.md",
     "caffeinate -i -s env PYTHONPATH=. python3.11 -m scripts.demo --stage run --reused runs/old_run >> runs/loop_demo/logs/run.log 2>&1",
-    "python3.11 - <<'EOF'\nimport json\nprint(json.load(open('docs/results/demo_v1.json')))\nx = 3 > 2\nEOF",
+    "python3.11 -c \"import json\nprint(json.load(open('docs/results/demo_v1.json')))\nx = 3 > 2\"",
+    "git status --short\ngit log --oneline -3", "ls docs | wc -l", "env PYTHONPATH=. /usr/bin/env python3.11 -m scripts.demo",
+    "git --no-pager log -1", "ls > runs/loop_demo/list.txt 2>&1", "mkdir -p runs/loop_demo/logs", "git fetch origin", "git merge origin/main", "python3.11 runs/loop_demo/check_numbers.py",
+    "cat docs/loop/QUEUE.md | grep approved | sort | uniq -c", "test -f runs/loop_demo/state.json && echo yes",
     "mkdir -p runs/loop_demo/logs", "rm -r runs/loop_demo/tmp", "cp runs/loop_demo/a.json runs/loop_demo/b.json",
     "echo done > runs/loop_demo/state.txt", "python3.11 -m scripts.demo 2>/dev/null",
 ])
@@ -64,7 +67,7 @@ def test_ordinary_work_is_let_through(command: str, root: Path) -> None:
 
 @pytest.mark.parametrize("command", [
     "rm docs/loop/STOP", "sed -i '' 's/a/b/' docs/loop/CHARTER.md", "echo x >> docs/loop/QUEUE.md", "cp /tmp/g.py scripts/loop_guard.py",
-    "python3.11 -c \"open('docs/loop/QUEUE.md','w').write('x')\"", "python3.11 - <<'EOF'\nopen('.claude/settings.local.json','w')\nEOF",
+    "python3.11 -c \"open('docs/loop/QUEUE.md','w').write('x')\"", "python3.11 -c \"open('.claude/settings.local.json','w')\"",
     "rm -rf .git/hooks", "mv .claude .claude2", "echo '{}' > .claude/settings.json", "touch .github/workflows/x.yml",
     "rm agents/hybrid_model.py", "sed -i '' 's/a/b/' envs/ibl_2afc.py", "cp x.ndjson data/ibl/reference.ndjson",
     "rm scripts/demo.py", "mv docs/DEMO_PROTOCOL.md docs/OLD.md", "echo x > docs/DEMO_PROTOCOL.md", "git checkout main -- scripts/demo.py",
@@ -92,6 +95,19 @@ def test_writes_to_protected_files_are_blocked(path: str, root: Path) -> None:
 ])
 def test_ordinary_writes_are_let_through(path: str, root: Path) -> None:
     assert write(path, root) is None
+
+
+@pytest.mark.parametrize("command", [
+    "whoami", "docker run x", "bash runs/loop_demo/go.sh", "sh -c 'ls'", "ls; whoami", "ls\nwhoami", "ls && id", "ls | xargs rm",
+    "ls $(whoami)", "ls `whoami`", "cat <(whoami)", "python3.11 - <<'EOF'\nprint(1)\nEOF", "echo \"unfinished", "FOO=1 whoami",
+    "env whoami", "caffeinate -i whoami", "/usr/bin/whoami", "python3 -c 'print(1)'", "node -e 1", "make all", "chmod +x x", "kill 1",
+    "git config user.name x", "git -c core.pager=less log", "git stash", "git gc", "git clone . /tmp/x", "git", "git fetch",
+    "git fetch upstream", "git -C .. status", "git --git-dir=../x/.git log", "cd .. && ls", "find . -delete", "ls;(whoami)",
+    "ls&(whoami)", "ls|(whoami)", "ls&&(whoami)", "ls 2>&1|whoami", "(whoami)", "ls <<< x", "rm /tmp/somewhere/file", "rm ../other/file",
+    "cp README.md ~/copy.md", "mkdir /tmp/loop_out", "mv runs/loop_demo/a ../../b", "touch /etc/x", "mkdir runs/other_study", "git fetch https://example.com/x.git", "git bundle create x --all", "git tag v1", "git apply x.patch",
+])
+def test_programs_that_are_not_on_the_list_are_refused(command: str, root: Path) -> None:
+    assert bash(command, root)
 
 
 def test_commits_only_on_loop_branches(root: Path, monkeypatch: pytest.MonkeyPatch) -> None:

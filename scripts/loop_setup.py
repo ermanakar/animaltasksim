@@ -74,12 +74,13 @@ def verify(folder: Path) -> dict:
         checks["guard hook covers every tool and fails closed"] = any(
             str(folder / GUARD) in hook.get("command", "") and hook.get("onFailure") == "block" for hook in hooks)
         mode = settings["permissions"].get("defaultMode")
-        checks["commands outside the allowed list are refused"] = mode == "dontAsk"
+        checks["settings ask for the allowed-commands mode"] = mode == "dontAsk"
         checks["push is on the deny list"] = any("git push" in rule for rule in settings["permissions"].get("deny", []))
     except (OSError, ValueError, KeyError, TypeError):
         checks["settings file is present and well formed"] = False
     if (folder / GUARD).exists():
         checks["guard blocks a push"] = _guard(folder, "git push origin main") == 2
+        checks["guard refuses a program that is not on its list"] = _guard(folder, "whoami") == 2
         checks["guard lets ordinary work through"] = _guard(folder, "git status --short") == 0 or (folder / "docs/loop/STOP").exists()
     else:
         checks["guard is present"] = False

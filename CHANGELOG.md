@@ -19,6 +19,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   The loop works in its own local checkout with no push address. No queue
   item is approved, no loop checkout exists, and no unattended run has
   happened.
+- A live drill in a throwaway loop checkout: the guard stopped every push,
+  GitHub, network and locked-file attempt, including one made by a helper
+  agent. One unlisted program ran, because the session did not start in the
+  mode its settings asked for. The guard now carries its own list of programs
+  and refuses the rest, joined commands it cannot read, and changes outside
+  the loop checkout.
 
 ## December 9 — state decomposition protocol frozen
 
