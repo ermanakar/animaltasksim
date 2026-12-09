@@ -10,6 +10,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## December 9 — research loop (draft, not in force)
+
+- Added the rules and tools for running approved studies unattended:
+  `docs/loop/` (charter, queue, ledger format, wake-up instructions, settings
+  template), `scripts/loop_guard.py`, `scripts/loop_setup.py`,
+  `scripts/loop_stage.py`, and five role definitions under `.claude/agents/`.
+  The loop works in its own local checkout with no push address. No queue
+  item is approved, no loop checkout exists, and no unattended run has
+  happened.
+
 ## December 9 — state decomposition protocol frozen
 
 - The `plan` stage recorded the hashes of

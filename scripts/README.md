@@ -18,6 +18,7 @@ development reference; see the [research plan](../docs/RESEARCH_PLAN.md).
 | What the latent state predicts about response time and omissions | `predict_from_state.py` (stages `plan`, `check`, `run`, `summarize`) |
 | State-level fingerprints in existing agents | `agent_state_fingerprints.py` (stages `plan`, `check`, `rollout`, `run`, `summarize`; agents replay the confirmation animals' schedules) |
 | What the switching gain in agents is made of | `state_decomposition.py` (stages `plan`, `check`, `rollout`, `run`, `summarize`; two added models, synthetic players, agents with one part switched off) |
+| Unattended research loop (draft, not in force) | `loop_setup.py` (`create`, `verify` the loop checkout), `loop_stage.py` (`queue`, `start`, `status` for budgeted stages), `loop_guard.py` (hook that blocks pushes, outside services and edits to frozen files) |
 | Confirmation on animals never downloaded | `confirm_within_animal.py` (stages `cohort`, `plan`, `download`, `convert`, `check`, `run`, `summarize`; `download` needs ONE-api) |
 | Figures for the two reports above | `render_state_direction_figures.py` (reads tracked snapshots only) |
 
@@ -31,6 +32,7 @@ Reports: [protocol](../docs/DEEP_REFERENCE_PROTOCOL.md) ·
 [agent fingerprints protocol](../docs/AGENT_STATE_FINGERPRINTS_PROTOCOL.md) ·
 [agent fingerprints result](../docs/AGENT_STATE_FINGERPRINTS.md) ·
 [state decomposition protocol](../docs/STATE_DECOMPOSITION_PROTOCOL.md) ·
+[research loop charter](../docs/loop/CHARTER.md) ·
 [first look](../docs/DEEP_EXPLORATION.md) ·
 [sensitivity](../docs/VARIANT_SENSITIVITY.md) ·
 [outcome split](../docs/OUTCOME_SPLIT.md).
