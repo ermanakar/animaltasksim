@@ -1,0 +1,55 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "disableBypassPermissionsMode": "disable",
+    "allow": [
+      "Read",
+      "Grep",
+      "Glob",
+      "Edit",
+      "Write",
+      "Agent",
+      "Bash(python3.11 *)",
+      "Bash(git status*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git checkout *)",
+      "Bash(git switch *)",
+      "Bash(git branch*)",
+      "Bash(git log*)",
+      "Bash(git diff*)",
+      "Bash(git show*)",
+      "Bash(git rev-parse *)",
+      "Bash(git fetch origin*)",
+      "Bash(git merge origin/main*)",
+      "Bash(ls*)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(mkdir *)",
+      "Bash(date*)"
+    ],
+    "deny": [
+      "Bash(git push*)",
+      "Bash(gh *)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3.11 \"{CHECKOUT}/scripts/loop_guard.py\"",
+            "timeout": 15,
+            "onFailure": "block",
+            "statusMessage": "Loop guard"
+          }
+        ]
+      }
+    ]
+  }
+}
