@@ -7,6 +7,9 @@ trial logs, and a shared evaluation pipeline. Explanations are judged by
 held-out prediction of animal choices and by behavioral fingerprints, not by
 reward alone.
 
+[Try the wheel task](https://shopofluba.de/animaltasksim) and see where
+three computer players behaved differently from 43 mice.
+
 ## What has been established
 
 **1. A source-verified mouse reference.** The adopted IBL reference (120
